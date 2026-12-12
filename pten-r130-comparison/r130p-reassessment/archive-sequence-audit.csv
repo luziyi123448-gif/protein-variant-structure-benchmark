@@ -1,0 +1,7 @@
+member,zip_crc32,structure,topology,trajectory,changes_vs_canonical_wt,residue_130,residue_155,residue_170
+wt-1.tar.gz,a5f0eb18,pten.pdb,500ns.tpr,500ns.trr,none,R,Y,S
+wt-2.tar.gz,72d2abac,pten.pdb,500ns-2.tpr,500ns.trr,none,R,Y,S
+wt-3.tar.gz,e17bed64,pten.pdb,500ns.tpr,500ns.trr,none,R,Y,S
+R130P-1.tar.gz,61890d6f,R130P.pdb,500ns.tpr,500ns.xtc,R130P Y155S S170I,P,S,I
+R130P-2.tar.gz,f8b67bae,R130P.pdb,500ns.tpr,500ns.xtc,R130P Y155S S170I,P,S,I
+R130P-3.tar.gz,c9cc3f08,R130P.pdb,500ns.tpr,500ns.trr,R130P Y155S S170I,P,S,I

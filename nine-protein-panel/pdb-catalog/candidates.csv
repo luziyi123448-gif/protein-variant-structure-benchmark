@@ -1,0 +1,557 @@
+﻿gene,variant,pdb,entity,chains,annotated,aligned_residue,mutation_annotation,method,resolution_A,title
+BRAF,V600E,1UWJ,1UWJ_1,"A,B",False,E,YES,X-RAY DIFFRACTION,3.5,The complex of mutant V599E B-RAF and BAY439006.
+BRAF,V600E,3OG7,3OG7_1,"A,B",False,E,"I544A, I551K, Q562R, L588N, K630S, F667E, Y673S, A688R, L706S, A688R, L706S, Q709R, S713E, L716E, S720E",X-RAY DIFFRACTION,2.45,B-Raf Kinase V600E oncogenic mutant in complex with PLX4032
+BRAF,V600E,4CQE,4CQE_1,"A,B",False,E,YES,X-RAY DIFFRACTION,2.3,B-Raf Kinase V600E mutant in complex with a diarylthiazole B-Raf Inhibitor
+BRAF,V600E,4EHG,4EHG_1,"A,B",True,E,V600E,X-RAY DIFFRACTION,3.5,B-Raf Kinase Domain in Complex with an Aminopyridimine-based Inhibitor
+BRAF,V600E,4G9R,4G9R_1,"A,B",True,E,V600E,X-RAY DIFFRACTION,3.2,B-Raf V600E Kinase Domain Bound to a Type II Dihydroquinazoline Inhibitor
+BRAF,V600E,4MNF,4MNF_1,"A,B",True,E,V600E,X-RAY DIFFRACTION,2.802,Crystal structure of BRAF-V600E bound to GDC0879
+BRAF,V600E,4R5Y,4R5Y_1,"A,B",True,E,"V600E, I543A, I544S, I551K, Q562R, L588N, K630S, F667E, Y673S, A688R, L706S, Q709R, S713E, L716E, S720E, P722S, K723G",X-RAY DIFFRACTION,3.5,The complex structure of Braf V600E kinase domain with a novel Braf inhibitor
+BRAF,V600E,4FK3,4FK3_1,"A,B",True,E,"I543A, I544S, I551K, Q562R, L588N, V600E, K630S, F667E, Y673S, A688R, L706S, Q709R, S713E, L716E, S720E, P722S, K723G",X-RAY DIFFRACTION,2.65,B-Raf Kinase V600E Oncogenic Mutant in Complex with PLX3203
+BRAF,V600E,3IDP,3IDP_1,"B,A",True,E,V600E,X-RAY DIFFRACTION,2.7,B-Raf V600E kinase domain in complex with an aminoisoquinoline inhibitor
+BRAF,V600E,4XV1,4XV1_1,"A,B",True,E,"S446A,S447A,I543A,I544S,I551K,Q562R,L588N,V600E,K630S,F667E,Y673S,A688R",X-RAY DIFFRACTION,2.47,B-Raf Kinase V600E oncogenic mutant in complex with PLX7904
+BRAF,V600E,4XV2,4XV2_1,"A,B",True,E,"S446A,S447A,I543A,I544S,I551K,Q562R,L588N,V600E,K630S,F667E,Y673S,A688R",X-RAY DIFFRACTION,2.5,B-Raf Kinase V600E oncogenic mutant in complex with Dabrafenib
+BRAF,V600E,4XV3,4XV3_1,"A,B",True,E,"S446A,S447A,I543A,I544S,I551K,Q562R,L588N,V600E,K630S,F667E,Y673S,A688R",X-RAY DIFFRACTION,2.8,B-Raf Kinase V600E oncogenic mutant in complex with PLX7922
+BRAF,V600E,5C9C,5C9C_1,"A,B",True,E,V600E,X-RAY DIFFRACTION,2.7,CRYSTAL STRUCTURE OF BRAF(V600E) IN COMPLEX WITH LY3009120 COMPND
+BRAF,V600E,5JRQ,5JRQ_1,"A,B",True,E,"I543A, I544S, I551K, Q562R, L588N, K630S, F667E, Y673S, A688R, L706S, Q709R, S713E, L716E, S720E, P722S, K723G, V600E",X-RAY DIFFRACTION,2.287,BRAFV600E Kinase Domain In Complex with Chemically Linked Vemurafenib Inhibitor VEM-6-VEM
+BRAF,V600E,5JSM,5JSM_1,"A,B,C,D",True,E,"I543A, I544S, I551K, Q562R, L588N, K630S, F667E, Y673S, A688R, L706S, Q709R, S713E, L716E, S720E, P722S, K723G, V600E",X-RAY DIFFRACTION,2.19,BRAFV600E Kinase Domain In Complex with Chemically Linked Vemurafenib Inhibitor VEM-3-VEM
+BRAF,V600E,5JT2,5JT2_1,"A,B,C,D",True,E,"I543A, I544S, I551K, Q562R, L588N, K630S, F667E, Y673S, A688R, L706S, Q709R, S713E, L716E, S720E, P722S, K723G, V600E",X-RAY DIFFRACTION,2.702,BRAFV600E Kinase Domain In Complex with Chemically Linked Vemurafenib Inhibitor VEM-BISAMIDE
+BRAF,V600E,6P3D,6P3D_1,A,False,E,,X-RAY DIFFRACTION,2.11,The co-crystal structure of BRAF(V600E) with ponatinib
+BRAF,V600E,6P7G,6P7G_1,"A,B,C,D",True,E,"I543A, I544S, I551K, Q562R, L588N, V600E, K630S, F667E, Y673S, A688R, L706S, Q709R, S713E, L716E, S720E, P722S, K723G",X-RAY DIFFRACTION,2.65,The co-crystal structure of BRAF(V600E) with PHI1
+BRAF,V600E,6V34,6V34_1,"A,B",True,E,"I543A, I544S, I551K, Q562R, L588N, K630S, F667E, Y673S, A688R, L706S, Q709R, S713E, L716E, S720E, P722S, K723A, V600E",X-RAY DIFFRACTION,3.15,Crystal structure of BRAF V600E oncogenic mutant in complex with TAK-580
+BRAF,V600E,9RTQ,9RTQ_1,"B,C,F,G",False,E,,X-RAY DIFFRACTION,2.91,Crystal structure of BRAF:MEK1 complex with symmetric dimer interface bound to AMPPNP
+BRAF,D594G,8VYW,8VYW_2,C,True,G,D594G,ELECTRON MICROSCOPY,4.76,Cryo-EM Structure of the BRAF D594G monomer
+BRAF,K601E,8VYV,8VYV_2,C,True,E,K601E,ELECTRON MICROSCOPY,5.86,Cryo-EM Structure of the BRAF K601E monomer
+BRAF,V600E,8VYS,8VYS_1,A,True,E,V600E,ELECTRON MICROSCOPY,3.06,Cryo-EM Structure of the BRAF V600E monomer bound to PLX8394
+BRAF,V600E,8VYR,8VYR_1,A,True,E,V600E,ELECTRON MICROSCOPY,4.32,Cryo-EM Structure of the BRAF V600E monomer bound to GDC0879
+BRAF,V600K,8VYQ,8VYQ_2,C,True,K,V600K,ELECTRON MICROSCOPY,4.43,Cryo-EM Structure of the BRAF V600K monomer
+BRAF,V600E,8VYP,8VYP_2,C,True,E,V600E,ELECTRON MICROSCOPY,3.29,Cryo-EM Structure of the BRAF V600E monomer
+BRAF,V600E,8C7Y,8C7Y_1,"A,B",False,E,,X-RAY DIFFRACTION,1.65,Crystal structure of BRAF V600E in complex with a hybrid compound 6
+BRAF,V600E,7ZR6,7ZR6_3,K,False,E,,ELECTRON MICROSCOPY,4.2,CryoEM structure of HSP90-CDC37-BRAF(V600E)-PP5(open) complex
+BRAF,V600E,7ZR5,7ZR5_3,K,False,E,,ELECTRON MICROSCOPY,3.9,CryoEM structure of HSP90-CDC37-BRAF(V600E)-PP5(closed) complex
+BRAF,V600E,7ZR0,7ZR0_3,K,False,E,,ELECTRON MICROSCOPY,3.4,CryoEM structure of HSP90-CDC37-BRAF(V600E) complex.
+BRAF,V600E,7P3V,7P3V_1,"A,B",False,E,,X-RAY DIFFRACTION,2.37,B-Raf V600E structure bound to a new inhibitor
+BRAF,V600E,9RTS,9RTS_2,"C,B",False,E,,X-RAY DIFFRACTION,2.3,Crystal structure of BRAF:MEK1(pS222) complex with asymmetric dimer interface bound to ADP
+BRAF,V600E,9RTR,9RTR_2,"C,B",False,E,,X-RAY DIFFRACTION,2.6,Crystal structure of BRAF:MEK1 complex with asymmetric dimer interface bound to AMPPNP
+KRAS,G12C,11FL,11FL_1,A,True,C,"G12C,Y96D,C118S",X-RAY DIFFRACTION,1.5,"Structure of GDP-bound KRAS-G12C/Y96D, a Switch-II Pocket Inhibitor Resistance Mutant"
+KRAS,Q61K,12XE,12XE_1,A,True,K,Q61K,X-RAY DIFFRACTION,1.01,Crystal structure of KRAS(Q61K) bound to GppNHp and ligand
+KRAS,G12D,4DSU,4DSU_1,A,True,D,G12D,X-RAY DIFFRACTION,1.7,Small-molecule ligands bind to a distinct pocket in Ras and inhibit SOS-mediated nucleotide exchange activity
+KRAS,G12D,4DST,4DST_1,A,True,D,G12D,X-RAY DIFFRACTION,2.3,Small-molecule ligands bind to a distinct pocket in Ras and inhibit SOS-mediated nucleotide exchange activity
+KRAS,G12D,4DSO,4DSO_1,A,True,D,G12D,X-RAY DIFFRACTION,1.85,Small-molecule ligands bind to a distinct pocket in Ras and inhibit SOS-mediated nucleotide exchange activity
+KRAS,G12D,4DSN,4DSN_1,A,True,D,G12D,X-RAY DIFFRACTION,2.03,Small-molecule ligands bind to a distinct pocket in Ras and inhibit SOS-mediated nucleotide exchange activity
+KRAS,Q61H,3GFT,3GFT_1,"A,B,C,D,E,F",False,H,,X-RAY DIFFRACTION,2.27,Human K-Ras (Q61H) in complex with a GTP analogue
+KRAS,G13C,36OM,36OM_1,A,False,C,,X-RAY DIFFRACTION,1.25,Crystal structure of KRAS G13C complexed with GMPPNP
+KRAS,G13C,36OK,36OK_1,"A,B",False,C,,X-RAY DIFFRACTION,1.21,"Tri-complex of RMC-8839, KRAS G13C, and CypA"
+KRAS,G13C,36OJ,36OJ_1,"A,B",False,C,,X-RAY DIFFRACTION,1.74,"Tri-complex of Compound 2, KRAS G13C, and CypA"
+KRAS,G13C,36OI,36OI_1,"A,B",False,C,,X-RAY DIFFRACTION,1.47,"Tri-complex of Compound 1, KRAS G13C, and CypA"
+KRAS,G13C,35VB,35VB_1,A,True,C,G13C,X-RAY DIFFRACTION,2.85,Crystal structure of KRAS G13C (GMPPNP-bound) in complex with RAS-binding domain (RBD) and cysteine-rich domain (CRD) of BRAF
+KRAS,G12C,29MH,29MH_1,A,True,C,"G12C, C51S, C80L, C118S",X-RAY DIFFRACTION,1.79,Inhibitor of GTP-Bound KRASG12C
+KRAS,G12C,29MG,29MG_1,"A,B",True,C,"G12C, C51S, C80L, C118S",X-RAY DIFFRACTION,1.42,Inhibitor of GTP-Bound KRASG12C
+KRAS,G12C,29MF,29MF_1,"A,B",True,C,"G12C, C51S, C80L, C118S",X-RAY DIFFRACTION,1.95,Inhibitor of GTP-Bound KRASG12C
+KRAS,G12C,29MA,29MA_1,"A,B",True,C,"G12C, C51S, C80L, C118S",X-RAY DIFFRACTION,1.56,Inhibitor of GTP-Bound KRASG12C
+KRAS,G12D,24HT,24HT_1,A,True,D,G12D,X-RAY DIFFRACTION,1.7,Human KRAS G12D (GDP-bound) in complex with macrocyclic peptide inhibitor AP2527
+KRAS,G12D,24HS,24HS_1,"A,B,C,D,E,F,G,H",True,D,G12D,X-RAY DIFFRACTION,2.53,Human KRAS G12D (GDP-bound) in complex with macrocyclic peptide inhibitor AP4959
+KRAS,G12D,24HR,24HR_1,"A,B,C,D",True,D,G12D,X-RAY DIFFRACTION,2.07,Human KRAS G12D (GDP-bound) in complex with macrocyclic peptide inhibitor AP6252
+KRAS,Q61K,12UW,12UW_1,"A,B",True,K,Q61K,X-RAY DIFFRACTION,2.05,Crystal structure of KRAS(Q61K) bound to GDP and ligand
+KRAS,G12C,12LC,12LC_1,A,True,C,"G12C, C51S, C80L, C118S",X-RAY DIFFRACTION,1.9,Crystal structure of human KRAS G12C covalently bound to AM-8719
+KRAS,G12C,12LB,12LB_1,A,True,C,"G12C, C118A",X-RAY DIFFRACTION,1.26,"Crystal structure of human KRAS G12C covalently bound to 1,4-dimethyl-pyrazol-5-yl piperidine compound 5"
+KRAS,G12C,12LA,12LA_1,A,True,C,"G12C, C118A",X-RAY DIFFRACTION,1.1,Crystal structure of human KRAS G12C covalently bound to 4-methyl-thiazol-5-yl piperidine compound 4
+KRAS,G12C,12KZ,12KZ_1,A,True,C,"G12C, C118A",X-RAY DIFFRACTION,1.45,Crystal structure of human KRAS G12C covalently bound to thiazol-2-yl piperidine compound 3
+KRAS,G12V,12FG,12FG_1,A,True,V,G12V,X-RAY DIFFRACTION,1.43,KRAS G12V in complex with GDP and a macrocyclic inhibitor (Compound 12).
+KRAS,G12V,12FF,12FF_1,"A,B,C,D",True,V,G12V,X-RAY DIFFRACTION,2.1,KRAS G12V in complex with GDP and a macrocyclic inhibitor (Compound 20).
+KRAS,G12D,11QE,11QE_1,A,True,D,"G12D, I55E",X-RAY DIFFRACTION,1.23,Crystal structure of GDP-bound KRAS G12D/I55E: Suppressing G12D oncogenicity via second-site I55E mutation
+KRAS,G12C,11GH,11GH_1,A,True,C,"G12C,Y96D,C118S",X-RAY DIFFRACTION,2.5,"Structure of GMPPNP-bound KRAS-G12C/Y96D, a Switch-II Pocket Inhibitor Resistance Mutant, in Complex with the RAF1 RBD-CRD"
+KRAS,G12C,11FU,11FU_1,"A,B,C",True,C,"G12C, R68S, C118S",X-RAY DIFFRACTION,1.65,"Structure of GDP-bound KRAS-G12C/R68S, a Switch-II Pocket Inhibitor Resistance Mutant"
+KRAS,G12C,11FT,11FT_1,A,True,C,"G12C,Q99L,C118S",X-RAY DIFFRACTION,1.16,"Structure of GDP-bound KRAS-G12C/Q99L, a Switch-II Pocket Inhibitor Resistance Mutant"
+KRAS,G12C,11FB,11FB_1,A,True,C,"G12C,Y96C,C118S",X-RAY DIFFRACTION,1.5,"Structure of GDP-bound KRAS-G12C/Y96C, a Switch-II Pocket Inhibitor Resistance Mutant"
+KRAS,G12C,11ES,11ES_1,A,True,C,"G12C, H95Q, C118S",X-RAY DIFFRACTION,1.35,"Structure of GDP-bound KRAS-G12C/H95Q, a Switch-II Pocket Inhibitor Resistance Mutant"
+KRAS,G12C,10NV,10NV_1,"A,B",True,C,G12C; C51S; C80L; C118S,X-RAY DIFFRACTION,1.52,Structure of kRas G12C Bound to Inhibitor 13ba
+KRAS,G12C,10NU,10NU_1,"A,B",True,C,G12C; C51S; C80L; C118S,X-RAY DIFFRACTION,1.5,Structure of kRas G12C bound to Inhibitor 13ab
+KRAS,G12C,10JT,10JT_1,"A,B",False,C,,X-RAY DIFFRACTION,1.489,"CRYSTAL STRUCTURE OF KIRSTEN RAT SARCOMA G12C COMPLEXED WITH GMPPNP AND COVALENTLY BOUND TO 1-[(2R,3R)-3-{[(7P)-7-(8-ethynyl-7-fluoronaphthalen-1-yl)-8-fluoro-2-{ [(2R,4R,7aS)-2-fluorotetrahydro-1H-pyrrolizin-7a(5H)-yl]methoxy}pyrido[4,3-d] pyrimidin-4-yl](methyl)amino}-2-methylpyrrolidin-1-yl]-3-(pyrazin-2-yl)propan-1-one"
+KRAS,G12C,4M1Y,4M1Y_1,"A,B,C",False,C,,X-RAY DIFFRACTION,1.491,Crystal Structure of small molecule vinylsulfonamide 15 covalently bound to K-Ras G12C
+KRAS,G12V,5MLA,5MLA_1,A,False,V,,X-RAY DIFFRACTION,2.19,Crystal structure of human RAS in complex with darpin K55
+KRAS,Q61H,5OCT,5OCT_1,"A,B,C,D,E,F",True,H,Q61H,X-RAY DIFFRACTION,2.07,Discovery of small molecules binding to KRAS via high affinity antibody fragment competition method.
+KRAS,Q61H,5OCO,5OCO_1,"B,A,C,D,E,F",True,H,Q61H,X-RAY DIFFRACTION,1.66,Discovery of small molecules binding to KRAS via high affinity antibody fragment competition method.
+KRAS,G12D,5OCG,5OCG_1,A,False,D,,X-RAY DIFFRACTION,1.48,Discovery of small molecules binding to KRAS via high affinity antibody fragment competition method.
+KRAS,G12V,5O2T,5O2T_1,A,False,V,,X-RAY DIFFRACTION,2.19,Human KRAS in complex with darpin K27
+KRAS,G12V,5O2S,5O2S_1,"A,C,E,G",False,V,,X-RAY DIFFRACTION,3.22,Human KRAS in complex with darpin K27
+KRAS,G12V,5MLB,5MLB_1,"A,C,E,G",False,V,,X-RAY DIFFRACTION,3.22,Crystal structure of human RAS in complex with darpin K27
+KRAS,G12C,5KYK,5KYK_1,"A,B,C",False,C,,X-RAY DIFFRACTION,2.702,Covalent GTP-competitive inhibitors of KRAS G12C: Guanosine bisphosphonate Analogs
+KRAS,G12C,5F2E,5F2E_1,A,True,C,"G12C, C51S, C80L, C118S, R151G, E153D, Q165K, Y166H, R167K, L168E",X-RAY DIFFRACTION,1.4,Crystal Structure of small molecule ARS-853 covalently bound to K-Ras G12C
+KRAS,Q61L,4WA7,4WA7_1,A,True,L,Q61L,X-RAY DIFFRACTION,1.986,Crystal Structure of a GDP-bound Q61L Oncogenic Mutant of Human GT- Pase KRas
+KRAS,G13D,4TQA,4TQA_1,"A,B",False,D,,X-RAY DIFFRACTION,1.13,Crystal Structure of a GDP-bound G13D Oncogenic Mutant of Human GTPase KRas
+KRAS,G12V,4TQ9,4TQ9_1,"A,B",True,V,G12V,X-RAY DIFFRACTION,1.491,Crystal Structure of a GDP-bound G12V Oncogenic Mutant of Human GTPase KRas
+KRAS,G12R,4QL3,4QL3_1,A,True,R,G12R,X-RAY DIFFRACTION,1.041,Crystal Structure of a GDP-bound G12R Oncogenic Mutant of Human GTPase KRas
+KRAS,G12V,4Q03,4Q03_1,A,True,V,"G12V, S39C, C118S",X-RAY DIFFRACTION,1.201,Second-site screening of K-Ras in the presence of covalently attached first-site ligands
+KRAS,G12V,4Q02,4Q02_1,A,True,V,"G12V, S39C, C118S",X-RAY DIFFRACTION,1.702,Second-site screening of K-Ras in the presence of covalently attached first-site ligands
+KRAS,G12V,4Q01,4Q01_1,"A,B",True,V,"G12V, S39C, C118S",X-RAY DIFFRACTION,1.291,Second-site screening of K-Ras in the presence of covalently attached first-site ligands
+KRAS,G12V,4PZZ,4PZZ_1,A,True,V,"G12V, S39C, C118S",X-RAY DIFFRACTION,1.403,Second-site screening of K-Ras in the presence of covalently attached first-site ligands
+KRAS,G12V,4PZY,4PZY_1,"A,B",True,V,"G12V, Q70C, C118S",X-RAY DIFFRACTION,1.88,Second-site screening of K-Ras in the presence of covalently attached first-site ligands
+KRAS,G12C,4NMM,4NMM_1,A,True,C,G12C,X-RAY DIFFRACTION,1.89,Crystal Structure of a G12C Oncogenic Variant of Human KRas Bound to a Novel GDP Competitive Covalent Inhibitor
+KRAS,G12C,4M22,4M22_1,"A,B,C",False,C,,X-RAY DIFFRACTION,2.09,Crystal Structure of small molecule acrylamide 16 covalently bound to K-Ras G12C
+KRAS,G12C,4M21,4M21_1,"A,B,C",False,C,,X-RAY DIFFRACTION,1.94,Crystal Structure of small molecule acrylamide 11 covalently bound to K-Ras G12C
+KRAS,G12C,4M1W,4M1W_1,"A,B,C",False,C,,X-RAY DIFFRACTION,1.58,Crystal Structure of small molecule vinylsulfonamide covalently bound to K-Ras G12C
+KRAS,G12C,4M1T,4M1T_1,"A,B,C",False,C,,X-RAY DIFFRACTION,1.703,Crystal Structure of small molecule vinylsulfonamide 14 covalently bound to K-Ras G12C
+KRAS,G12C,4M1S,4M1S_1,"A,B,C",False,C,,X-RAY DIFFRACTION,1.552,Crystal Structure of small molecule vinylsulfonamide 13 covalently bound to K-Ras G12C
+KRAS,G12C,4M1O,4M1O_1,"A,B,C",False,C,,X-RAY DIFFRACTION,1.571,Crystal Structure of small molecule vinylsulfonamide 7 covalently bound to K-Ras G12C
+KRAS,G12C,4LYJ,4LYJ_1,A,False,C,,X-RAY DIFFRACTION,1.927,"Crystal Structure of small molecule vinylsulfonamide 9 covalently bound to K-Ras G12C, alternative space group"
+KRAS,G12C,4LYH,4LYH_1,"A,B,C",False,C,,X-RAY DIFFRACTION,1.371,Crystal Structure of small molecule vinylsulfonamide 9 covalently bound to K-Ras G12C
+KRAS,G12C,4LYF,4LYF_1,"A,B,C",False,C,,X-RAY DIFFRACTION,1.568,Crystal Structure of small molecule vinylsulfonamide 8 covalently bound to K-Ras G12C
+KRAS,G12C,4LV6,4LV6_1,"A,B",False,C,,X-RAY DIFFRACTION,1.5,Crystal Structure of small molecule disulfide 4 covalently bound to K-Ras G12C
+KRAS,G12C,4LUC,4LUC_1,"A,B",False,C,,X-RAY DIFFRACTION,1.29,Crystal Structure of small molecule disulfide 6 bound to K-Ras G12C
+KRAS,G12C,4LRW,4LRW_1,"A,B",False,C,,X-RAY DIFFRACTION,2.151,"Crystal Structure of K-Ras G12C (cysteine-light), GDP-bound"
+KRAS,G12C,4LDJ,4LDJ_1,A,False,C,,X-RAY DIFFRACTION,1.15,Crystal Structure of a GDP-bound G12C Oncogenic Mutant of Human GTPase KRas
+KRAS,G12C,4L8G,4L8G_1,A,False,C,,X-RAY DIFFRACTION,1.521,"Crystal Structure of K-Ras G12C, GDP-bound"
+KRAS,G12V,4EPY,4EPY_1,A,True,V,"G12V, C118S",X-RAY DIFFRACTION,1.801,Discovery of Small Molecules that Bind to K-Ras and Inhibit Sos-mediated Activation
+KRAS,G12V,4EPX,4EPX_1,A,True,V,"G12V, C118S",X-RAY DIFFRACTION,1.76,Discovery of Small Molecules that Bind to K-Ras and Inhibit Sos-mediated Activation
+KRAS,G12D,4EPR,4EPR_1,A,True,D,"G12D, C118S",X-RAY DIFFRACTION,2.0,Discovery of Small Molecules that Bind to K-Ras and Inhibit Sos-Mediated Activation.
+KRAS,G12V,5UQW,5UQW_1,"A,B",True,V,G12V,X-RAY DIFFRACTION,1.5,Crystal structure of human KRAS G12V mutant in complex with GDP
+KRAS,G12V,6CC9,6CC9_2,B,True,V,G12V,SOLUTION NMR,,NMR data-driven model of GTPase KRas-GMPPNP:Cmpd2 complex tethered to a nanodisc
+KRAS,G12C,6EPL,6EPL_1,R,True,C,"G12C, C118S, D126E, T127S, K128R",X-RAY DIFFRACTION,2.55,Ras guanine exchange factor SOS1 (Rem-cdc25) in complex with KRAS(G12C)
+KRAS,G13D,6E6G,6E6G_1,A,False,D,,X-RAY DIFFRACTION,1.93,KRAS G13D bound to GDP (K13GDP)
+KRAS,G13D,6E6F,6E6F_1,"A,B",True,D,G13D,X-RAY DIFFRACTION,3.401,KRAS G13D bound to GppNHp (K13GNP)
+KRAS,G12R,6CU6,6CU6_1,"A,B,C",True,R,G12R,X-RAY DIFFRACTION,1.5,Crystal structure of GMPPNP-bound G12R mutant of human KRAS4b
+KRAS,G12V,6CCX,6CCX_2,B,True,V,G12V,SOLUTION NMR,,NMR data-driven model of GTPase KRas-GMPPNP:Cmpd2 complex tethered to a nanodisc
+KRAS,G12V,6CCH,6CCH_2,B,True,V,G12V,SOLUTION NMR,,NMR data-driven model of GTPase KRas-GMPPNP tethered to a nanodisc (E3 state)
+KRAS,A146T,6BOF,6BOF_1,"A,B",False,T,,X-RAY DIFFRACTION,1.401,Crystal structure of KRAS A146T-GDP demonstrating open switch 1 conformation
+KRAS,G12C,6B0Y,6B0Y_1,"A,B",True,C,"G12C, C51S, C80L, C118S",X-RAY DIFFRACTION,1.43,Crystal Structure of small molecule ARS-917 covalently bound to K-Ras G12C
+KRAS,G12C,6B0V,6B0V_1,"A,B",True,C,"G12C, C51S, C80L, C118S",X-RAY DIFFRACTION,1.29,Crystal Structure of small molecule ARS-107 covalently bound to K-Ras G12C
+KRAS,G12C,6ARK,6ARK_1,A,True,C,"G12C, C51S,  C80L,  C118S",X-RAY DIFFRACTION,1.75,Crystal Structure of compound 10 covalently bound to K-Ras G12C
+KRAS,G12C,5YY1,5YY1_1,A,False,C,"C51S,C80L,C118S",X-RAY DIFFRACTION,1.69,Co-crystal Structure of KRAS (G12C) covalently bound with Quinazoline based inhibitor JBI739
+KRAS,G12C,5YXZ,5YXZ_1,A,False,C,"C51S,C80L,C118S",X-RAY DIFFRACTION,1.7,Co-crystal Structure of KRAS (G12C) covalently bound with Quinazoline based inhibitor JBI484
+KRAS,G12D,5XCO,5XCO_1,A,True,D,G12D,X-RAY DIFFRACTION,1.25,Crystal structure of human K-Ras G12D Mutant in complex with GDP and Cyclic Inhibitory Peptide
+KRAS,G12V,5WPM,5WPM_1,A,False,V,,X-RAY DIFFRACTION,1.72,"KRas G12V, bound to GppNHp and miniprotein 225-11(A30R)"
+KRAS,G12V,5WLB,5WLB_1,"A,D",False,V,,X-RAY DIFFRACTION,1.72,"KRas G12V, bound to GppNHp and miniprotein 225-15a/b"
+KRAS,G12V,5WHE,5WHE_1,"A,D,G,J",True,V,"G12V, D38P",X-RAY DIFFRACTION,1.91,"KRas G12V/D38P, bound to GppNHp and miniprotein 225-11"
+KRAS,G12V,5WHD,5WHD_1,"A,B,C,D",True,V,G12V D38P,X-RAY DIFFRACTION,1.641,"Crystal structure of KRas G12V/D38P, bound to GDP"
+KRAS,G12V,5WHB,5WHB_1,"A,D,G,J",True,V,G12V,X-RAY DIFFRACTION,2.18,"KRas G12V, bound to GDP and miniprotein 225-11(A30R)"
+KRAS,G12V,5WHA,5WHA_1,"A,D,G,J",True,V,G12V,X-RAY DIFFRACTION,2.04,"KRas G12V, bound to GDP and miniprotein 225-11"
+KRAS,G12A,5VQ0,5VQ0_1,"A,B",True,A,"G12A, C118S",X-RAY DIFFRACTION,2.3,Crystal structure of human KRAS G12A mutant in complex with GDP (EDTA soaked)
+KRAS,G12A,5VPZ,5VPZ_1,"A,B",True,A,"G12A, C118S",X-RAY DIFFRACTION,1.85,Crystal structure of human KRAS G12A mutant in complex with GTP-gamma-S
+KRAS,G12A,5VPY,5VPY_1,"A,B",True,A,"G12A, C118S",X-RAY DIFFRACTION,2.0,Crystal structure of human KRAS G12A mutant in complex with GppNHp
+KRAS,G12A,5VPI,5VPI_1,"A,B",True,A,"G12A, C118S",X-RAY DIFFRACTION,1.62,Crystal structure of human KRAS G12A mutant in complex with GTP
+KRAS,G12A,5VP7,5VP7_1,"A,F",True,A,"G12A, C118S",X-RAY DIFFRACTION,1.7,Crystal structure of human KRAS G12A mutant in complex with GDP
+KRAS,G12C,5V9U,5V9U_1,"A,B",True,C,"G12C, C51S, C80L, C118S, R151G, E153D, Q165K, Y166H, R167K, L168E",X-RAY DIFFRACTION,1.38,Crystal Structure of small molecule ARS-1620 covalently bound to K-Ras G12C
+KRAS,G12C,5V9O,5V9O_1,A,False,C,,X-RAY DIFFRACTION,1.56,KRAS G12C inhibitor
+KRAS,G12C,5V9L,5V9L_1,"A,B,C",False,C,,X-RAY DIFFRACTION,1.981,KRAS G12C in bound to quinazoline based switch II pocket (SWIIP) binder
+KRAS,G12C,5V71,5V71_1,"A,B,C,D,E,F",True,C,G12C,X-RAY DIFFRACTION,2.228,KRAS G12C in bound to quinazoline based switch II pocket (SWIIP) binder
+KRAS,G12C,5V6V,5V6V_1,"A,B",True,C,G12C/C51S/C80L/C118S,X-RAY DIFFRACTION,1.72,Crystal structure of small molecule aziridine 3 covalently bound to K-Ras G12C
+KRAS,G12C,5V6S,5V6S_1,A,True,C,G12C/C51S/C80L/C118S,X-RAY DIFFRACTION,1.7,Crystal structure of small molecule acrylamide 1 covalently bound to K-Ras G12C
+KRAS,G12D,5USJ,5USJ_1,"A,B,C,D,E,F",True,D,G12D,X-RAY DIFFRACTION,1.94,Crystal Structure of human KRAS G12D mutant in complex with GDPNP
+KRAS,G12D,5US4,5US4_1,"A,B",True,D,G12D,X-RAY DIFFRACTION,1.83,Crystal structure of human KRAS G12D mutant in complex with GDP
+KRAS,G12D,5UFQ,5UFQ_1,"A,B",True,D,G12D,X-RAY DIFFRACTION,2.199,K-RasG12D(GNP)/R11.1.6 complex
+KRAS,G12C,6EPM,6EPM_1,R,True,C,"G12C, C118S, D126E, T127S, K128R",X-RAY DIFFRACTION,2.5,Ras guanine nucleotide exchange factor SOS1 (Rem-cdc25) in complex with KRAS(G12C) and fragment screening hit F1
+KRAS,G12D,6JTN,6JTN_3,C,False,D,,X-RAY DIFFRACTION,1.9,Crystal structure of HLA-C08 in complex with a tumor mut10m peptide
+KRAS,G12D,6JTO,6JTO_3,C,False,D,,X-RAY DIFFRACTION,1.7,Crystal structure of HLA-C05 in complex with a tumor mut10m peptide
+KRAS,G12D,6JTP,6JTP_3,C,False,D,,X-RAY DIFFRACTION,1.9,Crystal structure of HLA-C08 in complex with a tumor mut9m peptide
+KRAS,G12V,6O4Y,6O4Y_3,C,False,V,,X-RAY DIFFRACTION,1.58,Structure of HLA-A2:01 with peptide MM91
+KRAS,G12C,6OIM,6OIM_1,A,False,C,"C51S,C80L,C118S",X-RAY DIFFRACTION,1.65,Crystal Structure of human KRAS G12C covalently bound to AMG 510
+KRAS,G13D,6OB3,6OB3_1,"A,C",True,D,G13D,X-RAY DIFFRACTION,2.1,Crystal structure of G13D-KRAS (GMPPNP-bound) in complex with GAP-related domain (GRD) of neurofibromin (NF1)
+KRAS,G12C,6N2K,6N2K_1,A,True,C,"G12C,C51S,C80L,C118S",X-RAY DIFFRACTION,1.72,Tetrahydropyridopyrimidines as Covalent Inhibitors of KRAS-G12C
+KRAS,G12C,6N2J,6N2J_1,A,True,C,"G12C,C51S,C80L,C118S",X-RAY DIFFRACTION,1.8,Tetrahydropyridopyrimidines as Covalent Inhibitors of KRAS-G12C
+KRAS,V14I,6MQN,6MQN_1,"A,B,C",False,I,,X-RAY DIFFRACTION,1.6,Crystal structure of KRAS V14I-GDP demonstrating disorder switch 1 conformation - Form 2
+KRAS,V14I,6MQG,6MQG_1,A,False,I,,X-RAY DIFFRACTION,1.5,Crystal structure of KRAS V14I-GDP demonstrating open switch 1 conformation - Form 1
+KRAS,Q61H,6MNX,6MNX_1,"A,B,C,D,E,F",False,H,,X-RAY DIFFRACTION,2.2,Structural basis of impaired hydrolysis in KRAS Q61H mutant
+KRAS,G12V,6H47,6H47_1,A,False,V,,X-RAY DIFFRACTION,1.7,Human KRAS in complex with darpin K19
+KRAS,G12V,6H46,6H46_1,A,False,V,,X-RAY DIFFRACTION,2.22,Human KRAS in complex with darpin K13
+KRAS,Q61H,6GQY,6GQY_1,"A,B,C,D,E,F",True,H,Q61H,X-RAY DIFFRACTION,2.75,KRAS-169 Q61H GPPNHP + CH-3
+KRAS,Q61H,6GQX,6GQX_2,B,True,H,Q61H,X-RAY DIFFRACTION,2.2,KRAS-169 Q61H GPPNHP + CH-2
+KRAS,Q61H,6GQX,6GQX_1,"A,C,D,E,F",True,H,Q61H,X-RAY DIFFRACTION,2.2,KRAS-169 Q61H GPPNHP + CH-2
+KRAS,Q61H,6GQW,6GQW_2,E,True,H,Q61H,X-RAY DIFFRACTION,2.8,KRAS-169 Q61H GPPNHP + CH-1
+KRAS,Q61H,6GQW,6GQW_1,"A,B,C,D,F",True,H,Q61H,X-RAY DIFFRACTION,2.8,KRAS-169 Q61H GPPNHP + CH-1
+KRAS,Q61H,6GQT,6GQT_1,"A,B,C,D,E,F",True,H,Q61H,X-RAY DIFFRACTION,1.69,KRAS-169 Q61H GPPNHP + PPIN-2
+KRAS,Q61H,6GOM,6GOM_1,"A,B,C,D,E,F",True,H,Q61H,X-RAY DIFFRACTION,1.63,KRAS-169 Q61H GPPNHP + PPIN-1
+KRAS,Q61H,6GOG,6GOG_1,"A,B,C,D,E,F",True,H,Q61H,X-RAY DIFFRACTION,2.05,KRAS-169 Q61H GPPNHP
+KRAS,G12D,6GOF,6GOF_1,A,True,D,G12D,X-RAY DIFFRACTION,1.98,KRAS full length G12D GPPNHP
+KRAS,G12V,6GOE,6GOE_1,A,True,V,G12V,X-RAY DIFFRACTION,1.6,KRAS full length G12V GPPNHP
+KRAS,G12D,6GJ8,6GJ8_1,A,False,D,,X-RAY DIFFRACTION,1.65,CRYSTAL STRUCTURE OF KRAS G12D (GPPCP) IN COMPLEX WITH BI 2852
+KRAS,G12D,6GJ7,6GJ7_1,A,False,D,,X-RAY DIFFRACTION,1.67,CRYSTAL STRUCTURE OF KRAS G12D (GPPCP) IN COMPLEX WITH 22
+KRAS,G12D,6GJ6,6GJ6_1,A,False,D,,X-RAY DIFFRACTION,1.761,CRYSTAL STRUCTURE OF KRAS G12D (GPPCP) IN COMPLEX WITH 18
+KRAS,G12D,6GJ5,6GJ5_1,"A,B",False,D,C118S,X-RAY DIFFRACTION,1.499,CRYSTAL STRUCTURE OF KRAS G12D (GPPCP) IN COMPLEX WITH 15
+KRAS,Q61H,6FA4,6FA4_2,"A,C,D,E,F",False,H,,X-RAY DIFFRACTION,2.02,Antibody derived (Abd-7) small molecule binding to KRAS.
+KRAS,Q61H,6FA4,6FA4_1,B,True,H,Q61H,X-RAY DIFFRACTION,2.02,Antibody derived (Abd-7) small molecule binding to KRAS.
+KRAS,Q61H,6FA3,6FA3_2,A,True,H,Q61H,X-RAY DIFFRACTION,1.82,Antibody derived (Abd-6) small molecule binding to KRAS.
+KRAS,Q61H,6FA3,6FA3_1,"B,C,D,E,F",True,H,Q61H,X-RAY DIFFRACTION,1.82,Antibody derived (Abd-6) small molecule binding to KRAS.
+KRAS,Q61H,6FA2,6FA2_3,C,True,H,Q61H,X-RAY DIFFRACTION,2.6,Antibody derived (Abd-5) small molecule binding to KRAS.
+KRAS,Q61H,6FA2,6FA2_2,"B,D,E,F",True,H,Q61H,X-RAY DIFFRACTION,2.6,Antibody derived (Abd-5) small molecule binding to KRAS.
+KRAS,Q61H,6FA2,6FA2_1,A,True,H,Q61H,X-RAY DIFFRACTION,2.6,Antibody derived (Abd-5) small molecule binding to KRAS.
+KRAS,Q61H,6FA1,6FA1_3,E,True,H,Q61H,X-RAY DIFFRACTION,1.97,Antibody derived (Abd-4) small molecule binding to KRAS.
+KRAS,Q61H,6FA1,6FA1_2,"A,C,D,F",True,H,Q61H,X-RAY DIFFRACTION,1.97,Antibody derived (Abd-4) small molecule binding to KRAS.
+KRAS,Q61H,6FA1,6FA1_1,B,True,H,Q61H,X-RAY DIFFRACTION,1.97,Antibody derived (Abd-4) small molecule binding to KRAS.
+KRAS,Q61H,6F76,6F76_1,"B,A,C,D,E,F",True,H,Q61H,X-RAY DIFFRACTION,2.2,Antibody derived (Abd-8) small molecule binding to KRAS.
+KRAS,G12C,6EPP,6EPP_1,R,True,C,"G12C, C118S, D126E, T127S, K128R",X-RAY DIFFRACTION,2.4,RAS GUANINE EXCHANGE FACTOR SOS1 (REM-CDC25) IN COMPLEX WITH KRAS(G12C) AND FRAGMENT SCREENING HIT F4
+KRAS,G12C,6EPO,6EPO_1,R,True,C,"G12C, C118S, D126E, T127S, K128R",X-RAY DIFFRACTION,2.4,RAS GUANINE EXCHANGE FACTOR SOS1 (REM-CDC25) IN COMPLEX WITH KRAS(G12C) AND FRAGMENT SCREENING HIT F3
+KRAS,G12C,6EPN,6EPN_1,R,True,C,"G12C, C118S, D126E, T127S, K128R",X-RAY DIFFRACTION,2.5,Ras guanine exchange factor SOS1 (Rem-cdc25) in complex with KRAS(G12C) and fragment screening hit F2
+KRAS,G12D,6QUU,6QUU_1,"A,B",False,D,,X-RAY DIFFRACTION,1.477,Crystal Structure of KRAS-G12D in complex with GMP-PCP
+KRAS,G12D,7ACF,7ACF_1,"A,B,C,D",False,D,,X-RAY DIFFRACTION,1.91,CRYSTAL STRUCTURE OF CRYSTAL FORM 2 OF AN ACTIVE KRAS G12D (GPPCP) DIMER IN COMPLEX WITH BI-5747
+KRAS,G12D,7ACA,7ACA_1,"A,B,C,D",False,D,,X-RAY DIFFRACTION,1.57,CRYSTAL STRUCTURE OF AN ACTIVE KRAS G12D (GPPCP) DIMER IN COMPLEX WITH BI-5747
+KRAS,G12C,7A47,7A47_1,"A,C,E",True,C,G12C,X-RAY DIFFRACTION,2.16,KRASG12C GDP form in complex with Cpd4
+KRAS,G12C,7A1Y,7A1Y_1,A,True,C,G12C,X-RAY DIFFRACTION,2.004,KRASG12C GDP form in complex with Cpd2
+KRAS,G12C,7A1X,7A1X_1,A,True,C,G12C,X-RAY DIFFRACTION,1.32,KRASG12C GDP form in complex with Cpd1
+KRAS,G12C,7A1W,7A1W_1,A,True,C,G12C,X-RAY DIFFRACTION,1.76,KRASG12C GDP form in complex with Cpd3
+KRAS,G12D,6ZLI,6ZLI_1,"A,B",False,D,,X-RAY DIFFRACTION,1.73,CRYSTAL STRUCTURE OF KRAS-G12D IN COMPLEX WITH COMPOUND 13 AND GCP
+KRAS,G12D,6ZL5,6ZL5_1,A,False,D,,X-RAY DIFFRACTION,1.645,CRYSTAL STRUCTURE OF KRAS-G12D(C118S) IN COMPLEX WITH BI-2852 AND GDP
+KRAS,G12V,6XHA,6XHA_1,A,True,V,"G12V, C118S",X-RAY DIFFRACTION,2.87,Crystal Structure of KRAS-G12V (GMPPNP-bound) in complex with RAS-binding domain (RBD) and cysteine-rich domain (CRD) of RAF1/CRAF
+KRAS,G13D,6XGV,6XGV_1,A,True,D,G13D,X-RAY DIFFRACTION,2.11,Crystal Structure of KRAS-G13D (GMPPNP-bound) in complex with RAS-binding domain (RBD) and cysteine-rich domain (CRD) of RAF1/CRAF
+KRAS,Q61R,6XGU,6XGU_1,A,True,R,Q61R,X-RAY DIFFRACTION,2.7,Crystal Structure of KRAS-Q61R (GMPPNP-bound) in complex with RAS-binding domain (RBD) and cysteine-rich domain (CRD) of RAF1/CRAF
+KRAS,G12D,6WS4,6WS4_1,"A,B,C,D",True,D,"G12D, K104Q",X-RAY DIFFRACTION,1.84,"Crystal structure of KRAS-G12D/K104Q mutant, GDP-bound"
+KRAS,G12D,6WGN,6WGN_1,"A,B,C",True,D,"G12D, C51S, C80L, C118S",X-RAY DIFFRACTION,1.601,Crystal structure of K-Ras(G12D) GppNHp bound to cyclic peptide ligand KD2
+KRAS,G12D,6W4F,6W4F_2,"B,C",False,D,,SOLUTION NMR,,NMR-driven structure of KRAS4B-GDP homodimer on a lipid bilayer nanodisc
+KRAS,G12D,6W4E,6W4E_2,"B,C",False,D,,SOLUTION NMR,,NMR-driven structure of KRAS4B-GTP homodimer on a lipid bilayer nanodisc
+KRAS,Q61L,6V6F,6V6F_3,C,True,L,Q61L,X-RAY DIFFRACTION,2.542,Crystal structure of Q61L KRAS(GMPPNP)-NF1(GRD)-SPRED1(EVH1) complex
+KRAS,G12C,6UT0,6UT0_1,"A,B,C,D",True,C,"G12C, C51S, C80L, C118S",X-RAY DIFFRACTION,1.94,"Identification of the Clinical Development Candidate MRTX849, a Covalent KRASG12C Inhibitor for the Treatment of Cancer"
+KRAS,G12C,6USZ,6USZ_1,A,True,C,"G12C, C51S, C80L, C118S",X-RAY DIFFRACTION,2.03,"Identification of the Clinical Development Candidate MRTX849, a Covalent KRASG12C Inhibitor for the Treatment of Cancer"
+KRAS,G12C,6USX,6USX_1,"A,B",True,C,"G12C, C51S, C80L, C118S",X-RAY DIFFRACTION,2.27,"Identification of the Clinical Development Candidate MRTX849, a Covalent KRASG12C Inhibitor for the Treatment of Cancer"
+KRAS,G12C,6TAN,6TAN_1,A,True,C,"G12C, C51S, C80L, C118S",X-RAY DIFFRACTION,1.16,X-RAY STRUCTURE OF HUMAN K-RAS G12C IN COMPLEX WITH COVALENT ISOQUINOLINONE INHIBITOR (COMPOUND 17)
+KRAS,G12C,6TAM,6TAM_1,A,True,C,"G12C, C51S, C80L, C118S",X-RAY DIFFRACTION,1.64,X-RAY STRUCTURE OF HUMAN K-RAS G12C IN COMPLEX WITH COVALENT ISOQUINOLINONE INHIBITOR (COMPOUND 3)
+KRAS,G12C,6T5V,6T5V_1,A,False,C,,X-RAY DIFFRACTION,1.31,KRasG12C ligand complex
+KRAS,G12C,6T5B,6T5B_1,A,False,C,,X-RAY DIFFRACTION,1.37,KRasG12C ligand complex
+KRAS,G12D,6QUX,6QUX_1,"A,B",False,D,,X-RAY DIFFRACTION,1.62,Crystal Structure of KRAS-G12D in Complex with Natural Product-Like Compound 15
+KRAS,G12D,6QUW,6QUW_1,"A,B",False,D,,X-RAY DIFFRACTION,1.242,Crystal Structure of KRAS-G12D in Complex with Natural Product-Like Compound 9b
+KRAS,G12D,6QUV,6QUV_1,"A,B",False,D,,X-RAY DIFFRACTION,1.475,Crystal Structure of KRAS-G12D in complex with GMP-PCP and compound 15R
+KRAS,G12C,6PGP,6PGP_1,"A,B",False,C,"C51S,C80L,C118S",X-RAY DIFFRACTION,1.5,Crystal structure of human KRAS G12C covalently bound to a quinazolinone inhibitor
+KRAS,G12C,6PGO,6PGO_1,"A,B",False,C,"C51S,C80L,C118S",X-RAY DIFFRACTION,1.6,Crystal structure of human KRAS G12C covalently bound to a phthalazine inhibitor
+KRAS,G12C,6P8Z,6P8Z_1,"A,B",False,C,"C51S,C80L,C118S",X-RAY DIFFRACTION,1.65,Crystal structure of human KRAS G12C covalently bound to an acryloylazetidine acetamide inhibitor
+KRAS,G12C,6P8Y,6P8Y_1,"A,B",False,C,"C51S,C80L,C118S",X-RAY DIFFRACTION,2.31,Crystal structure of human KRAS G12C covalently bound to an acryloylazetidine acetamide inhibitor.
+KRAS,G12C,6P8X,6P8X_1,"A,B,C,D",False,C,"C51S,C80L,C118S",X-RAY DIFFRACTION,2.11,Crystal structure of human KRAS G12C covalently bound to an acryloylazetidine acetamide inhibitor.
+KRAS,G12C,6P8W,6P8W_1,"A,B",False,C,"C51S,C80L,C118S",X-RAY DIFFRACTION,2.1,Crystal structure of human KRAS G12C covalently bound to an acryloylazetidine acetamide inhibitor.
+KRAS,G12S,7TLG,7TLG_1,"A,B",True,S,G12S,X-RAY DIFFRACTION,1.80000720583,Crystal Structure of small molecule beta-lactone 5 covalently bound to K-Ras(G12S)
+KRAS,G12S,7TLE,7TLE_1,A,True,S,G12S,X-RAY DIFFRACTION,1.98716752773,Crystal Structure of small molecule beta-lactone 1 covalently bound to K-Ras(G12S)
+KRAS,G12D,7T47,7T47_1,A,True,D,"G12D, C51S, C80L, C118S",X-RAY DIFFRACTION,1.27,KRAS G12D (GppCp) with MRTX-1133
+KRAS,G12V,7SCX,7SCX_1,A,True,V,G12V,X-RAY DIFFRACTION,1.96,KRAS full-length G12V in complex with RGL1 Ras association domain
+KRAS,G12D,7RT5,7RT5_1,A,True,D,"G12D, C51S, C80L, C118S",X-RAY DIFFRACTION,1.29,"Crystal structure of KRAS G12D with compound 36 (4-[(1R,5S)-3,8-diazabicyclo[3.2.1]octan-3-yl]-7-(8-ethynyl-7-fluoronaphthalen-1-yl)-8-fluoro-2-{[(4s,7as)-tetrahydro-1H-pyrrolizin-7a(5H)-yl]methoxy}pyrido[4,3-d]pyrimidine) bound"
+KRAS,G12D,7RT4,7RT4_1,A,True,D,"G12D, C51S, C80L, C118S",X-RAY DIFFRACTION,2.1,"KRAS G12D in complex with Compound 5B (7-(8-chloronaphthalen-1-yl)-8-fluoro-2-{[(2S)-1-methylpyrrolidin-2-yl]methoxy}-4-(piperazin-1-yl)pyrido[4,3-d]pyrimidine)"
+KRAS,G12D,7RT3,7RT3_1,A,True,D,"G12D, C51S, C80L, C118S",X-RAY DIFFRACTION,1.56,"Crystal Structure of KRAS G12D with compound 24 (4-(4-[(1R,5S)-3,8-diazabicyclo[3.2.1]octan-3-yl]-8-fluoro-2-{[(2S,4S,7aR)-2-fluorotetrahydro-1H-pyrrolizin-7a(5H)-yl]methoxy}pyrido[4,3-d]pyrimidin-7-yl)naphthalen-2-ol) bound"
+KRAS,G12D,7RT2,7RT2_1,A,True,D,"G12D, C51S, C80L, C118S",X-RAY DIFFRACTION,1.59,"Crystal Structure of KRAS G12D with compound 25 (4-(4-[(1R,5S)-3,8-diazabicyclo[3.2.1]octan-3-yl]-8-fluoro-2-{[(2R,4R,7aS)-2-fluorotetrahydro-1H-pyrrolizin-7a(5H)-yl]methoxy}pyrido[4,3-d]pyrimidin-7-yl)naphthalen-2-ol) bound"
+KRAS,G12D,7RT1,7RT1_1,A,True,D,"G12D, C51S, C80L, C118S",X-RAY DIFFRACTION,1.27,"Crystal Structure of KRAS G12D with compound 15 (4-(4-[(1R,5S)-3,8-diazabicyclo[3.2.1]octan-3-yl]-8-fluoro-2-{[(2S)-1-methylpyrrolidin-2-yl]methoxy}pyrido[4,3-d]pyrimidin-7-yl)naphthalen-2-ol) bound"
+KRAS,G12D,7RSE,7RSE_1,"A,B",True,D,G12D,SOLUTION NMR,,"NMR-driven structure of the KRAS4B-G12D ""alpha-beta"" dimer on a lipid bilayer nanodisc"
+KRAS,G12D,7RSC,7RSC_1,"A,B",True,D,G12D,SOLUTION NMR,,"NMR-driven structure of the KRAS4B-G12D ""alpha-alpha"" dimer on a lipid bilayer nanodisc"
+KRAS,G12D,7RPZ,7RPZ_1,A,True,D,G12D,X-RAY DIFFRACTION,1.3,KRAS G12D in complex with MRTX-1133
+KRAS,G12C,7RP4,7RP4_1,"A,B",True,C,G12C,X-RAY DIFFRACTION,2.15,Crystal structure of KRAS G12C in complex with GNE-1952
+KRAS,G12C,7RP3,7RP3_1,A,True,C,G12C,X-RAY DIFFRACTION,2.0,Crystal structure of GNE-1952 alkylated KRAS G12C in complex with 2H11 CLAMP
+KRAS,G12C,7RP2,7RP2_1,A,True,C,G12C,X-RAY DIFFRACTION,2.2,Crystal structure of Kas G12C in complex with 2H11 CLAMP
+KRAS,G12D,7ROV,7ROV_1,"A,B",True,D,G12D,X-RAY DIFFRACTION,1.32,KRAS G12D Mutant in complex with GMPPCP and cyclic peptide MP-9903
+KRAS,G12C,7R0Q,7R0Q_1,"A,B",False,C,,X-RAY DIFFRACTION,1.95,KRasG12C in complex with GDP and compound 3
+KRAS,G12C,7R0N,7R0N_1,A,False,C,,X-RAY DIFFRACTION,1.2,KRasG12C in complex with GDP and compound 2
+KRAS,G12C,7R0M,7R0M_1,"A,B",False,C,,X-RAY DIFFRACTION,1.611,KRasG12C in complex with GDP and JDQ443
+KRAS,G12C,7OO7,7OO7_1,"A,D",True,C,G12C,X-RAY DIFFRACTION,1.48,KRasG12C ligand complex
+KRAS,G13C,7OK4,7OK4_1,A,True,C,G13C,X-RAY DIFFRACTION,1.7,Crystal Structure of KRasG13C in Complex with Nucleotide-based covalent Inhibitor bdaGDP
+KRAS,G13C,7OK3,7OK3_1,A,True,C,G13C,X-RAY DIFFRACTION,1.6,Crystal Structure of KRasG13C in Complex with Nucleotide-based Covalent Inhibitor edaGDP
+KRAS,G12C,7O70,7O70_1,"A,D",False,C,,X-RAY DIFFRACTION,1.18,KRasG12C ligand complex
+KRAS,G12C,7MDP,7MDP_1,A,True,C,G12C,X-RAY DIFFRACTION,1.96,KRas G12C in complex with G-2897
+KRAS,Q61R,7LC2,7LC2_1,"A,B",True,R,Q61R,X-RAY DIFFRACTION,2.7,Crystal Structure of KRAS4b-Q61R (GMPPNP-bound) in complex with the RAS-binding domain (RBD) of SIN1
+KRAS,G13D,7KFZ,7KFZ_1,"A,C",True,D,G13D,ELECTRON MICROSCOPY,3.47,Structure of a ternary KRas(G13D)-SOS complex
+KRAS,G12D,7F0W,7F0W_1,A,False,D,,X-RAY DIFFRACTION,1.39,Crystal structure of KRAS-G12D bound to GDP with switch 1 open conformation
+KRAS,G12D,7EYX,7EYX_1,A,True,D,G12D,X-RAY DIFFRACTION,1.82,Crystal structure of Mg-free KRAS-G12D bound to GDP
+KRAS,G12D,7EWB,7EWB_1,"A,B,C",True,D,G12D,X-RAY DIFFRACTION,1.99,GDP-bound KRAS G12D in complex with TH-Z835
+KRAS,G12D,7EWA,7EWA_1,"A,B,C",True,D,G12D,X-RAY DIFFRACTION,2.25,GDP-bound KRAS G12D in complex with TH-Z827
+KRAS,G12D,7EW9,7EW9_1,"A,B,C",True,D,G12D,X-RAY DIFFRACTION,2.13,GDP-bound KRAS G12D in complex with TH-Z816
+KRAS,G12V,7C41,7C41_1,"A,J,M,G",True,V,G12V,X-RAY DIFFRACTION,2.276,KRAS G12V and H-REV107 peptide complex
+KRAS,G12V,7C40,7C40_1,A,True,V,G12V,X-RAY DIFFRACTION,2.516,MgGDP bound KRAS G12V
+KRAS,G12D,7ACQ,7ACQ_1,"A,B,C",False,D,,X-RAY DIFFRACTION,1.86,CRYSTAL STRUCTURE OF INACTIVE KRAS G12D (GDP) IN COMPLEX WITH THE SOAKED DIMERIC INHIBITOR BI-5747
+KRAS,G12D,7ACH,7ACH_1,"A,B",False,D,,X-RAY DIFFRACTION,1.9,CRYSTAL STRUCTURE OF ACTIVE KRAS G12D (GPPCP) IN COMPLEX WITH THE SOAKED DIMERIC INHIBITOR BI-5747
+KRAS,G12C,8AZX,8AZX_1,A,False,C,,X-RAY DIFFRACTION,1.04,KRAS-G12C in complex with BI-2865
+KRAS,G12D,8FMK,8FMK_1,A,False,D,C118S,X-RAY DIFFRACTION,1.48,Crystal structure of human KRAS with extended switch I loop
+KRAS,G12D,8FMJ,8FMJ_1,A,False,D,C118S,X-RAY DIFFRACTION,1.33,Crystal structure of human KRAS in space group R32
+KRAS,G12D,8F0M,8F0M_1,"A,C",True,D,"G12D, C51S, C80L, C118S",X-RAY DIFFRACTION,2.44,Monobody 12D5 bound to KRAS(G12D)
+KRAS,G12D,8EZG,8EZG_1,A,True,D,"G12D, C51S, C80L, C118S",X-RAY DIFFRACTION,2.52,Monobody 12D1 bound to KRAS(G12D)
+KRAS,G13D,8EPW,8EPW_1,A,True,D,G13D,X-RAY DIFFRACTION,2.0,Crystal Structure of KRAS4b-G13D (GMPPNP-bound) in complex with RAS-binding domain (RBD) of RAF1/CRAF
+KRAS,K117N,8EIE,8EIE_1,A,True,N,K117N,X-RAY DIFFRACTION,1.41,KRAS4b K117N 1-185 bound to GNP-Mg2+
+KRAS,A146V,8EER,8EER_1,A,True,V,A146V,X-RAY DIFFRACTION,1.18,KRAS4B A146V 1-185 bound to GDP
+KRAS,A146T,8EDY,8EDY_1,A,True,T,A146T,X-RAY DIFFRACTION,1.18,KRAS4b A146T 1-185 bound to GDP
+KRAS,G13D,8EBZ,8EBZ_1,A,True,D,G13D,X-RAY DIFFRACTION,1.2,Crystal Structure of GMPPNP-bound KRAS-G13D mutant at 1.2 Ang resolution
+KRAS,G12C,8DNK,8DNK_1,A,False,C,"C51S,C80L,C118S",X-RAY DIFFRACTION,2.23,Crystal structure of human KRAS G12C covalently bound with Taiho WO2020/085493A1 compound 6
+KRAS,G12C,8DNJ,8DNJ_1,"A,B,C",False,C,"C51S,C80L,C118S",X-RAY DIFFRACTION,1.81,Crystal structure of human KRAS G12C covalently bound with AstraZeneca WO2020/178282A1 compound 76
+KRAS,G12C,8DNI,8DNI_1,A,False,C,"C51S,C80L,C118S",X-RAY DIFFRACTION,1.5,Crystal structure of human KRAS G12C covalently bound with Araxes WO2020/028706A1 compound I-1
+KRAS,G12R,8CX5,8CX5_1,"A,B",True,R,"G12R, C51S, C80L, C118S",X-RAY DIFFRACTION,1.72,"Crystal Structure of small molecule alpha,beta-ketoamide 4 covalently bound to K-Ras(G12R)"
+KRAS,G13D,8CPR,8CPR_1,A,False,D,,X-RAY DIFFRACTION,2.0,G13D mutant of KRAS4b (2-169) bound to GDP with the switch-I in fully open conformation crystallized in sodium potassium phosphate buffer
+KRAS,G13D,8BLR,8BLR_1,A,True,D,G13D,X-RAY DIFFRACTION,1.4,G13D mutant of KRAS4b (2-169) bound to GDP with the switch-I in fully open conformation
+KRAS,G12V,8BE5,8BE5_3,R,True,V,G12V,X-RAY DIFFRACTION,3.13,Crystal structure of SOS1-KRasG12V-Nanobody22-Nanobody75
+KRAS,G12V,8BE4,8BE4_2,R,True,V,G12V,X-RAY DIFFRACTION,1.9,Crystal structure of SOS1-KRasG12V-Nanobody14
+KRAS,G12V,8BE3,8BE3_2,"R,A",True,V,G12V,X-RAY DIFFRACTION,1.85,Crystal structure of KRasG12V-Nanobody84
+KRAS,G12C,8B78,8B78_1,A,False,C,,X-RAY DIFFRACTION,1.11,KRasG12C ligand complex
+KRAS,G12C,8B6I,8B6I_1,"A,B",False,C,,X-RAY DIFFRACTION,1.7,KRasG12C ligand complex
+KRAS,G12V,8B69,8B69_2,"B,D",True,V,G12V,X-RAY DIFFRACTION,3.07,Heterotetramer of K-Ras4B(G12V) and Rgl2(RBD)
+KRAS,G13D,8B00,8B00_1,A,False,D,,X-RAY DIFFRACTION,1.04,KRAS-G13D in complex with BI-2865
+KRAS,G12V,8AZZ,8AZZ_1,A,False,V,,X-RAY DIFFRACTION,1.02,KRAS-G12V in complex with BI-2865
+KRAS,G12D,8AZY,8AZY_1,A,False,D,,X-RAY DIFFRACTION,1.09,KRAS-G12D in complex with BI-2865
+KRAS,G12C,8AQ7,8AQ7_1,"A,B",False,C,,X-RAY DIFFRACTION,1.65,KRAS G12C IN COMPLEX WITH GDP AND COMPOUND 9
+KRAS,G12C,8AQ5,8AQ5_1,A,False,C,,X-RAY DIFFRACTION,1.8,KRAS G12C IN COMPLEX WITH GDP AND COMPOUND 16
+KRAS,G12V,8AFD,8AFD_1,"A,B,C,D",False,V,,X-RAY DIFFRACTION,1.633,CRYSTAL STRUCTURE OF BIT-BLOCKED KRAS-G12V-S39C IN COMPLEX WITH COMPOUND 20a
+KRAS,G12C,8AFC,8AFC_1,"A,B",False,C,,X-RAY DIFFRACTION,2.41,CRYSTAL STRUCTURE OF KRAS-G12C IN COMPLEX WITH COMPOUND 12
+KRAS,G12C,8AFB,8AFB_1,A,False,C,,X-RAY DIFFRACTION,1.12,CRYSTAL STRUCTURE OF KRAS-G12C IN COMPLEX WITH COMPOUND 23 (BI-0474)
+KRAS,G12D,7YV1,7YV1_1,A,True,D,G12D,X-RAY DIFFRACTION,1.454,Human K-Ras G12D (GDP-bound) in complex with cyclic peptide inhibitor LUNA18 and KA30L Fab
+KRAS,G12D,7YUZ,7YUZ_1,A,True,D,G12D,X-RAY DIFFRACTION,1.878,Human K-Ras G12D (GDP-bound) in complex with cyclic peptide inhibitor AP8784
+KRAS,G12C,7YCE,7YCE_1,A,True,C,"G12C, C118S",X-RAY DIFFRACTION,1.8,KRas G12C in complex with Compound 7b
+KRAS,G12C,7YCC,7YCC_1,"A,B,C",False,C,,X-RAY DIFFRACTION,1.79,KRas G12C in complex with Compound 5c
+KRAS,G12V,7W5R,7W5R_1,"A,E,I,M,Q,U",True,V,G12V,X-RAY DIFFRACTION,3.87,KRAS G12V and peptide complex
+KRAS,G12V,7U8H,7U8H_1,"A,B,C,D",True,V,G12V,X-RAY DIFFRACTION,1.702,Discovery of a KRAS G12V Inhibitor in vivo Tool Compound starting from an HSQC-NMR based Fragment Hit
+KRAS,G12S,7TLK,7TLK_1,"A,B",True,S,G12S,X-RAY DIFFRACTION,1.71102224586,Crystal Structure of K-Ras(G12S)
+KRAS,G13D,8ONV,8ONV_1,A,False,D,,X-RAY DIFFRACTION,1.01,KRAS-G13D in complex with BI-2493
+KRAS,G12V,8RRO,8RRO_5,"E,J,O,T,Y,d,i,n",False,V,,X-RAY DIFFRACTION,3.5,G12V-TCR complex with HLA-A3
+KRAS,G12C,8TVK,8TVK_1,A,True,C,G12C,X-RAY DIFFRACTION,1.04,KRAS 1-169 G12C Mutant at 100k
+KRAS,G12D,8TXE,8TXE_1,"A,B",True,D,G12D,X-RAY DIFFRACTION,1.35,Crystal structure of KRAS G12D in complex with GDP and compound 5
+KRAS,G12S,8TBN,8TBN_1,"A,B",True,S,G12S,X-RAY DIFFRACTION,1.46,"Tricomplex of RMC-7977, KRAS G12S, and CypA"
+KRAS,G12V,8TBM,8TBM_1,"A,B",True,V,G12V,X-RAY DIFFRACTION,1.57,"Tricomplex of RMC-7977, KRAS G12V, and CypA"
+KRAS,G12D,8TBL,8TBL_1,"A,B",True,D,G12D,X-RAY DIFFRACTION,1.88,"Tricomplex of RMC-7977, KRAS G12D, and CypA"
+KRAS,G12C,8TBK,8TBK_1,"A,B",True,C,G12C,X-RAY DIFFRACTION,1.26,"Tricomplex of RMC-7977, KRAS G12C, and CypA"
+KRAS,G12A,8TBJ,8TBJ_1,"A,B",True,A,G12A,X-RAY DIFFRACTION,1.45,"Tricomplex of RMC-7977, KRAS G12A, and CypA"
+KRAS,G12R,8TBH,8TBH_1,"A,B",True,R,G12R,X-RAY DIFFRACTION,1.5,"Tricomplex of RMC-7977, KRAS G12R, and CypA"
+KRAS,G12D,8T4V,8T4V_1,"A,B",True,D,G12D,X-RAY DIFFRACTION,1.47,Crystal structure of compound 1 bound to K-Ras(G12D)
+KRAS,G12D,8STN,8STN_1,"A,B",True,D,"G12D, G75A",X-RAY DIFFRACTION,2.03,"Crystal structure of KRAS-G12D/G75A mutant, GDP-bound"
+KRAS,G12C,8S8C,8S8C_1,A,True,C,G12C,X-RAY DIFFRACTION,1.9,Structure of Kras in complex with inhibitor MK-1084
+KRAS,G12V,8RNI,8RNI_3,C,False,V,,X-RAY DIFFRACTION,2.49,HLA-A*03:01 with KRAS-G12V-10mer
+KRAS,G12D,8R7X,8R7X_1,"A,B",False,D,,X-RAY DIFFRACTION,1.314,Kras G12D in complex with compound 4
+KRAS,G12D,8R7W,8R7W_1,"A,B",False,D,,X-RAY DIFFRACTION,1.161,Kras G12D in complex with compound 3
+KRAS,G12V,8QW7,8QW7_4,"A,E",True,V,"G12V, C118S",X-RAY DIFFRACTION,2.36,Crystal Structure of compound 4 in complex with KRAS G12V C118S GDP and pVHL:ElonginC:ElonginB
+KRAS,G12V,8QW6,8QW6_4,"E,A",True,V,"G12V, C118S",X-RAY DIFFRACTION,2.2,Crystal Structure of compound 3 in complex with KRAS G12V C118S GDP and pVHL:ElonginC:ElonginB
+KRAS,G12D,8QVU,8QVU_4,"E,A",False,D,,X-RAY DIFFRACTION,2.24,Crystal Structure of ligand ACBI3 in complex with KRAS G12D C118S GDP and pVHL:ElonginC:ElonginB complex
+KRAS,G12C,8QUG,8QUG_1,A,False,C,,X-RAY DIFFRACTION,1.56,KRAS-G12C in Complex with Compound 1
+KRAS,G12V,8QU8,8QU8_6,F,False,V,,ELECTRON MICROSCOPY,3.5,PROTAC-mediated complex of KRAS with VHL/Elongin-B/Elongin-C/Cullin-2/Rbx1
+KRAS,G12V,8PIY,8PIY_1,A,True,V,G12V,SOLUTION NMR,,NMR2 Structure of KRAS G12V (GMPPNP bound) in complex with (2E)-3-(1H-indol-2-yl)prop-2-enoic acid
+KRAS,G12V,8PI0,8PI0_1,A,True,V,G12V,SOLUTION NMR,,NMR2 Structure of KRAS G12V (GMPPNP bound) in complex with 5-(1H-indol-2-l)piperazin-2-one
+KRAS,G12V,8K50,8K50_3,"C,F,I,L",True,V,G12V,X-RAY DIFFRACTION,2.8,Crystal structure of HLA-A*11:01 in complex with KRAS G12V peptide (VVVGARGVGK)
+KRAS,G12R,8K4V,8K4V_3,"C,F,I,L",True,R,G12R,X-RAY DIFFRACTION,3.095,Crystal structure of HLA-A*11:01 in complex with KRAS G12R peptide (VVVGARGVGK)
+KRAS,G12C,8K4T,8K4T_3,"C,F",True,C,G12C,X-RAY DIFFRACTION,2.3,Crystal structure of HLA-A*11:01 in complex with KRAS G12C peptide (VVVGACGVGK)
+KRAS,G12D,8JJS,8JJS_1,A,True,D,G12D,X-RAY DIFFRACTION,1.534,Human K-Ras G12D (GDP-bound) in complex with cyclic peptide inhibitor AP10343
+KRAS,G12D,8JHL,8JHL_1,A,False,D,,X-RAY DIFFRACTION,2.10004053415,GDP-bound KRAS G12D in complex with YK-8S
+KRAS,G12C,8JGD,8JGD_1,A,True,C,G12C,X-RAY DIFFRACTION,1.60037058083,GDP-bound KRAS G12C in complex with YK-8S
+KRAS,G12V,8I5D,8I5D_5,P,True,V,G12V,X-RAY DIFFRACTION,3.3,Crystal structure of a TCR in complex with HLA-A*11:01 bound to KRAS peptide (VVGAVGVGK)
+KRAS,G12V,8I5C,8I5C_3,"C,H,M,R,W,b,g,l,q,v",True,V,G12V,X-RAY DIFFRACTION,3.34,Crystal structure of a TCR in complex with HLA-A*11:01 bound to KRAS peptide (VVGAVGVGK)
+KRAS,G12C,8G9Q,8G9Q_1,A,True,C,G12C,X-RAY DIFFRACTION,1.4,"Tricomplex of Compound-1, KRAS G12C, and CypA"
+KRAS,G12C,8G9P,8G9P_1,"A,B",True,C,G12C,X-RAY DIFFRACTION,1.5,"Tricomplex of RMC-4998, KRAS G12C, and CypA"
+KRAS,G13C,8G4H,8G4H_2,B,True,C,G13C,ELECTRON MICROSCOPY,2.87,KRAS G13C complex with GDP imaged on a cryo-EM imaging scaffold
+KRAS,G12V,8G4F,8G4F_2,B,True,V,G12V,ELECTRON MICROSCOPY,2.91,KRAS G12V complex with GDP imaged on a cryo-EM imaging scaffold
+KRAS,G12C,8G47,8G47_2,B,True,C,G12C,ELECTRON MICROSCOPY,3.19,KRAS G12C complex with GDP and AMG 510 imaged on a cryo-EM imaging scaffold
+KRAS,G12C,8G42,8G42_2,B,True,C,G12C,ELECTRON MICROSCOPY,3.02,KRAS G12C complex with GDP imaged on a cryo-EM imaging scaffold
+KRAS,G12D,9AX6,9AX6_1,"A,B",True,D,"G12D, C51S, C80L, C118S",X-RAY DIFFRACTION,1.65,"Tricomplex of Daraxonrasib (RMC-6236), KRAS G12D, and CypA"
+KRAS,G12V,9BG1,9BG1_1,"A,B",False,V,,X-RAY DIFFRACTION,1.51,"Tri-complex of Compound-3, KRAS G12V, and CypA"
+KRAS,G12V,9BG4,9BG4_1,"A,B",False,V,,X-RAY DIFFRACTION,1.14,"Tri-complex of Compound-2, KRAS G12V, and CypA"
+KRAS,G12A,9BHQ,9BHQ_2,"A,C",True,A,G12A,X-RAY DIFFRACTION,1.9,Crystal structure of KRAS G12A in a transition state mimetic complex with CYPA and RMC-7977
+KRAS,G12C,9BHP,9BHP_2,"A,C",True,C,G12C,X-RAY DIFFRACTION,2.1,Crystal structure of KRAS G12C in a transition state mimetic complex with CYPA and RMC-7977
+KRAS,G12S,9BHO,9BHO_2,"A,C",True,S,G12S,X-RAY DIFFRACTION,1.89,Crystal structure of KRAS G12S in a transition state mimetic complex with CYPA and RMC-7977
+KRAS,G12R,9BGC,9BGC_1,"A,B",True,R,G12R,X-RAY DIFFRACTION,1.87,"Tri-complex of Daraxonrasib (RMC-6236), KRAS G12R, and CypA"
+KRAS,Q61H,9BGB,9BGB_1,"A,B",True,H,Q61H,X-RAY DIFFRACTION,1.68,"Tri-complex of Daraxonrasib (RMC-6236), KRAS Q61H, and CypA"
+KRAS,G12C,9BGA,9BGA_1,"A,B",True,C,G12C,X-RAY DIFFRACTION,1.41,"Tri-complex of Daraxonrasib (RMC-6236), KRAS G12C, and CypA"
+KRAS,G12V,9BG7,9BG7_1,"A,B",True,V,G12V,X-RAY DIFFRACTION,1.6,"Tri-complex of Compound-6, KRAS G12V, and CypA"
+KRAS,G12V,9BG6,9BG6_1,"A,B",True,V,G12V,X-RAY DIFFRACTION,1.66,"Tri-complex of Daraxonrasib (RMC-6236), KRAS G12V, and CypA"
+KRAS,G13D,9BG5,9BG5_1,"A,B",True,D,G13D,X-RAY DIFFRACTION,1.67,"Tri-complex of Daraxonrasib (RMC-6236), KRAS G13D, and CypA"
+KRAS,G12V,9BG2,9BG2_1,"A,B",False,V,,X-RAY DIFFRACTION,1.64,"Tri-complex of Compound-10, KRAS G12V, and CypA"
+KRAS,G12C,9BFZ,9BFZ_1,"B,A",False,C,,X-RAY DIFFRACTION,1.8,"Tri-complex of Compound-5, KRAS G12C, and CypA"
+KRAS,G12C,9BFY,9BFY_1,"A,B",False,C,,X-RAY DIFFRACTION,1.26,"Tri-complex of Compound-14, KRAS G12C, and CypA"
+KRAS,G12C,9BFX,9BFX_1,"A,B",False,C,,X-RAY DIFFRACTION,1.4,"Tri-complex of Elironrasib (RMC-6291), KRAS G12C, and CypA"
+KRAS,G12C,9BFW,9BFW_1,A,False,C,,X-RAY DIFFRACTION,1.2,"Tri-complex of Compound-4, KRAS G12C, and CypA"
+KRAS,G12C,9BFV,9BFV_1,"A,B",False,C,,X-RAY DIFFRACTION,1.2,"Tri-complex of Compound-23, KRAS G12C, and CypA"
+KRAS,Q61R,8YJ2,8YJ2_3,C,False,R,,X-RAY DIFFRACTION,2.261,N17.1.2 recognition of NRAS neoantigens
+KRAS,Q61K,8YIV,8YIV_2,C,False,K,,X-RAY DIFFRACTION,2.101,N17.1.2 recognition of NRAS neoantigens
+KRAS,G12C,8X6R,8X6R_1,"A,B,C,D,E,F",False,C,,X-RAY DIFFRACTION,1.85,KRasG12C in complex with inhibitor
+KRAS,G12V,8WUL,8WUL_5,"N,K,Q,T",False,V,,X-RAY DIFFRACTION,2.36,Crystal structure of affinity enhanced TCR in complex with HLA-A*11:01 bound to KRAS-G12V peptide (VVGAVGVGK)
+KRAS,G12V,8WTE,8WTE_5,"J,G",False,V,S170C,X-RAY DIFFRACTION,2.17,Crystal structure of TCR in complex with HLA-A*11:01 bound to KRAS-G12V peptide (VVGAVGVGK)
+KRAS,G12C,8VRB,8VRB_3,C,True,C,G12C,ELECTRON MICROSCOPY,3.25,Structure of a synthetic antibody in complex with a class I MHC presenting a hapten-peptide conjugate
+KRAS,G12C,8VRA,8VRA_3,C,True,C,G12C,ELECTRON MICROSCOPY,3.12,Structure of a synthetic antibody in complex with a class I MHC presenting a hapten-peptide conjugate
+KRAS,G12C,8VR9,8VR9_3,C,True,C,G12C,ELECTRON MICROSCOPY,3.06,Structure of a synthetic antibody in complex with a class I MHC presenting a hapten-peptide conjugate
+KRAS,G12C,8VGQ,8VGQ_1,A,True,C,"G12C, C51S, C80L, C118S",ELECTRON MICROSCOPY,2.8,CryoEM structure of GNE-1952-alkylated KRAS G12C in complex with engineered conformationally rigid Fab 2H11.4DS
+KRAS,G12C,8V3A,8V3A_1,"A,B",True,C,G12C C118S,X-RAY DIFFRACTION,1.67,Crystal structure of KRAS-G12C (GDP-bound) in complex with BBO-8520
+KRAS,G12C,8V39,8V39_1,"A,B,C",True,C,G12C C118S,X-RAY DIFFRACTION,2.1,Crystal structure of active KRAS-G12C (GMPPNP-bound) in complex with BBO-8520
+KRAS,G13D,8UN5,8UN5_1,"A,B",False,D,,X-RAY DIFFRACTION,1.31,"KRAS-G13D-GDP in complex with Cpd38 ((E)-1-((3S)-4-(7-(6-amino-4-methyl-3-(trifluoromethyl)pyridin-2-yl)-6-chloro-8-fluoro-2-(((S)-2-methylenetetrahydro-1H-pyrrolizin-7a(5H)-yl)methoxy)quinazolin-4-yl)-3-methylpiperazin-1-yl)-3-(1,2,3,4-tetrahydroisoquinolin-8-yl)prop-2-en-1-one)"
+KRAS,G13D,8UN4,8UN4_1,A,True,D,G13D,X-RAY DIFFRACTION,1.57,KRAS-G13D-GDP in complex with Cpd36 ((E)-1-((3S)-4-(7-(6-amino-4-methyl-3-(trifluoromethyl)pyridin-2-yl)-6-chloro-8-fluoro-2-(((S)-2-methylenetetrahydro-1H-pyrrolizin-7a(5H)-yl)methoxy)quinazolin-4-yl)-3-methylpiperazin-1-yl)-3-(4-((dimethylamino)methyl)-5-methylpyridin-2-yl)prop-2-en-1-one)
+KRAS,G13D,8UN3,8UN3_1,"A,B,C,D",True,D,G13D,X-RAY DIFFRACTION,2.07,"KRAS-G13D-GDP in complex with Cpd5 (1-((S)-10-(6-amino-4-methyl-3-(trifluoromethyl)pyridin-2-yl)-11-chloro-7-(((2S,4R)-4-fluoro-1-methylpyrrolidin-2-yl)methoxy)-3,4,13,13a-tetrahydropyrazino[2',1':3,4][1,4]oxazepino[5,6,7-de]quinazolin-2(1H)-yl)prop-2-en-1-one)"
+KRAS,G12C,8UDR,8UDR_3,C,False,C,,ELECTRON MICROSCOPY,3.1,Structure of the P1B7 antibody bound to the Sotorasib-modified KRas G12C peptide presented by the A*03:01 MHC I complex
+KRAS,G12C,8TY9,8TY9_1,A,True,C,G12C,X-RAY DIFFRACTION,1.43,KRAS 1-169 G12C Mutant at 313k
+KRAS,G12C,8TY8,8TY8_1,A,True,C,G12C,X-RAY DIFFRACTION,1.4,KRAS 1-169 G12C Mutant at 310k
+KRAS,G12C,8TY2,8TY2_1,A,True,C,G12C,X-RAY DIFFRACTION,1.41,KRAS 1-169 G12C Mutant at 293k
+KRAS,G12C,8TXK,8TXK_1,A,True,C,G12C,X-RAY DIFFRACTION,1.38,KRAS 1-169 G12C Mutant at 240k
+KRAS,G12C,8TXJ,8TXJ_1,A,True,C,G12C,X-RAY DIFFRACTION,1.4,KRAS 1-169 G12C Mutant at 277k
+KRAS,G12D,8TXH,8TXH_1,"A,B",True,D,G12D,X-RAY DIFFRACTION,1.2,Crystal structure of KRAS G12D in complex with GDP and compound 14
+KRAS,G12D,8TXG,8TXG_1,A,True,D,G12D,X-RAY DIFFRACTION,1.5,Crystal structure of KRAS G12D in complex with GDP and compound 8
+KRAS,G13C,9I7Y,9I7Y_1,"A,B,C",False,C,,X-RAY DIFFRACTION,1.85,Crystal Structure of KRasG13C in Complex with Nucleotide-based Covalent Inhibitor 7b
+KRAS,G12C,9I5E,9I5E_1,"A,B",False,C,,ELECTRON MICROSCOPY,3.77,A Coiled Coil Module Strategy for High-Resolution Cryo-EM Structures of Small Proteins for Drug Discovery
+KRAS,G12V,9HMR,9HMR_1,"A,B,C,D",False,V,,X-RAY DIFFRACTION,1.5,KRAS-G12V-D92C covalently bound to BI-1830
+KRAS,G12D,9GLU,9GLU_1,"A,B",False,D,,X-RAY DIFFRACTION,1.9,Crystal structure of KRasG12D-GDP in complex with the peptide MPB1
+KRAS,G12D,9GBJ,9GBJ_1,A,False,D,,X-RAY DIFFRACTION,1.712,KRAS G12D in complex with covalent inhibitor
+KRAS,G12C,9E9I,9E9I_1,A,False,C,C118A,X-RAY DIFFRACTION,1.18,Crystal Structure of human KRAS G12C covalently bound to nopinone-derived naphthol compound 21
+KRAS,G12C,9E9H,9E9H_1,A,False,C,"C51S,C80L,C118S",X-RAY DIFFRACTION,1.65,Crystal structure of human KRAS G12C covalently bound to DEL triazine compound 5
+KRAS,G12D,9E5F,9E5F_1,A,True,D,G12D,X-RAY DIFFRACTION,1.35,Discovery of an Orally Bioavailable KRAS G12D Inhibitor
+KRAS,G12D,9E5D,9E5D_1,A,True,D,G12D,X-RAY DIFFRACTION,1.36,Discovery of an Orally Biovailable KRAS G12D Inhibitor
+KRAS,G12C,9DMM,9DMM_1,A,True,C,"G12C, C51S, C80S, C118S",X-RAY DIFFRACTION,1.9,Crystal structure of human KRAS G12C covalently bound to Divarasib (GDC6036)
+KRAS,G12D,9CTB,9CTB_2,"B,A",True,D,G12D,X-RAY DIFFRACTION,1.29,"Tri-complex of zoldonrasib (RMC-9805), KRAS G12D, and CypA"
+KRAS,G12D,9CTA,9CTA_1,"A,B",True,D,G12D,X-RAY DIFFRACTION,1.29,"Tricomplex of RMC-9945, KRAS G12D, and CypA"
+KRAS,G12D,9CT9,9CT9_1,"A,B",True,D,G12D,X-RAY DIFFRACTION,1.35,"Tricomplex of Compound 3, KRAS G12D, and CypA"
+KRAS,G12D,9CT8,9CT8_1,"A,B",True,D,G12D,X-RAY DIFFRACTION,1.28,"Tricomplex of Compound 2, KRAS G12D, and CypA"
+KRAS,G12D,9CT7,9CT7_1,"A,B",True,D,G12D,X-RAY DIFFRACTION,1.42,"Tricomplex of Compound 1, KRAS G12D, and CypA"
+KRAS,G12D,9C43,9C43_1,"A,B",True,D,"G12D, E3K",X-RAY DIFFRACTION,1.87,Crystal structure of GDP-bound KRAS E3K/G12D: Suppressing G12D oncogenicity via second-site E3K mutation
+KRAS,G12D,9C41,9C41_1,"A,B",True,D,"G12D, E62Q",X-RAY DIFFRACTION,1.94,Crystal structure of GDP-bound KRAS G12D/E62Q: Suppressing G12D oncogenicity via second-site E62Q mutation
+KRAS,G12D,9C40,9C40_1,"A,B",True,D,"G12D, V103Y",X-RAY DIFFRACTION,1.8,Crystal structure of GDP-bound KRAS G12D/V103Y: Suppressing G12D oncogenicity via second-site V103Y mutation
+KRAS,G12D,9C3Z,9C3Z_1,"A,B",True,D,"G12D, G60R",X-RAY DIFFRACTION,1.8,Crystal structure of GDP-bound KRAS G12D/G60R: Suppressing G12D oncogenicity via second-site G60R mutation
+KRAS,G12D,9C3V,9C3V_1,"A,B",True,D,"G12D, D54R",X-RAY DIFFRACTION,2.51,Crystal structure of GDP-bound KRAS G12D/D54R: Suppressing G12D oncogenicity via second-site D54R mutation
+KRAS,G12D,9C3R,9C3R_1,"A,B",True,D,"G12D, V45E",X-RAY DIFFRACTION,2.2,Crystal structure of GDP-bound KRAS G12D/V45E: Suppressing G12D oncogenicity via second-site V45E mutation
+KRAS,G12D,9C3Q,9C3Q_1,A,True,D,"G12D, R41Q",X-RAY DIFFRACTION,1.22,Crystal structure of GDP-bound KRAS G12D/R41Q: Suppressing G12D oncogenicity via second-site R41Q mutation
+KRAS,G12D,9C3N,9C3N_1,"A,B",True,D,"G12D, P34R",X-RAY DIFFRACTION,1.5,Crystal structure of GDP-bound KRAS G12D/P34R: Suppressing G12D oncogenicity via second-site P34R mutation
+KRAS,G12D,9C3M,9C3M_1,"A,B",True,D,"G12D, F28K",X-RAY DIFFRACTION,1.74,Crystal structure of GDP-bound KRAS G12D/F28K: Suppressing G12D oncogenicity via second-site F28K mutation
+KRAS,G12D,9C3K,9C3K_1,"A,B",True,D,"G12D, M67R",X-RAY DIFFRACTION,1.7,Crystal structure of GDP-bound KRAS G12D/M67R: Suppressing G12D oncogenicity via second-site M67R mutation
+KRAS,G12D,9BL0,9BL0_1,"A,B",True,D,"G12D, C51S, C80L, C118S",X-RAY DIFFRACTION,1.66,KRAS G12D Mutant KRAS 1-169 at 298 K bound to MRTX-1133
+KRAS,G12C,9BI2,9BI2_1,"A,C",True,C,G12C,X-RAY DIFFRACTION,2.15,Crystal structure of GMPPNP bound KRAS G12C in complex with CYPA and RMC-7977
+KRAS,G12D,9BI1,9BI1_1,"A,C",True,D,G12D,X-RAY DIFFRACTION,1.65,Crystal structure of GMPPNP bound KRAS G12D in complex with CYPA and RMC-7977
+KRAS,G12D,9L6A,9L6A_1,A,True,D,G12D,X-RAY DIFFRACTION,1.36,Crystal structure of KRas G12D (GDP) in complex with compound 1
+KRAS,G12C,9N9N,9N9N_1,"A,B",True,C,G12C,X-RAY DIFFRACTION,1.24,Crystal structure of KRAS(G12C) bound to the cyclic peptide UNC10415730A
+KRAS,G12V,9OEX,9OEX_1,"A,B",True,V,G12V,X-RAY DIFFRACTION,1.5,K-Ras G12V at 293 K
+KRAS,G12C,9PIZ,9PIZ_1,A,True,C,G12C,X-RAY DIFFRACTION,1.94,"Structure of KRAS-G12C bound to 1-[(4aR,10P,13R)-10-[5-amino-4-fluoro-3-methyl-2-(trifluoromethyl)phenyl]-11-chloro-9-fluoro-1,2,4a,5-tetrahydropyrazino[1',2':4,5][1,4]oxazino[2,3-c]quinolin-3(4H)-yl]prop-2-en-1-one (compound 15)"
+KRAS,G12D,9P45,9P45_1,A,True,D,"G12D, C118S",X-RAY DIFFRACTION,1.35,Crystal structure of KRAS-G12D (GMPPNP-bound) in complex with BBO-11818
+KRAS,G12D,9P44,9P44_1,"A,B",True,D,"G12D, C118S",X-RAY DIFFRACTION,1.7,Crystal structure of KRAS-G12D (GDP-bound) in complex with BBO-11818
+KRAS,G12D,9OUJ,9OUJ_1,"A,B",True,D,"G12D, C51S, C80L, C118S",X-RAY DIFFRACTION,1.89,K-Ras G12D 1-169 bound to MRTX-1133 at 310 K
+KRAS,G12D,9OUI,9OUI_1,"A,B",True,D,"G12D, C51S, C80L, C118S",X-RAY DIFFRACTION,1.86,K-Ras G12D 1-169 bound to MRTX-1133 at 313 K
+KRAS,G12D,9OUH,9OUH_1,A,True,D,"G12D, C51S, C80L, C118S",X-RAY DIFFRACTION,1.4,K-Ras G12D Cysteine Light at 293 K
+KRAS,G12D,9OU0,9OU0_1,"A,B",True,D,"G12D, C51S, C80L, C118S",X-RAY DIFFRACTION,1.81,K-Ras G12D 1-169 bound to MRTX-1133 at 277 K
+KRAS,Q61R,9O65,9O65_2,B,True,R,Q61R,ELECTRON MICROSCOPY,3.0,Cryo-EM structure of SHOC2-KRAS-PP1CA (SKP) complex
+KRAS,G12C,9O55,9O55_2,C,False,C,,ELECTRON MICROSCOPY,2.88,Structure of a synthetic antibody (RM010) in complex with a class I MHC presenting a hapten-peptide conjugate
+KRAS,Q61R,9O0S,9O0S_1,A,True,R,Q61R,X-RAY DIFFRACTION,1.89,"Crystal structure of KRAS-Q61R mutant, GMPPNP-bound"
+KRAS,G12C,9NZN,9NZN_1,A,False,C,,X-RAY DIFFRACTION,1.504,"Crystal Structure of Kirsten Rat Sarcoma G12C Complexed with GDP and Covalently Bound to an Adduct of (2S)-1-{4-[(7P)-7-(8-ethynyl-7-fluoro-3-hydroxynaphthalen-1-yl)-8-fluoro-2-{[(2R,4R,7aS)-2-fluorotetrahydro-1H-pyrrolizin-7a(5H)-yl]methoxy}pyrido[4,3-d]pyrimidin-4-yl]piperazin-1-yl}-2-fluoro-3-(1,3-thiazol-2-yl)propan-1-one"
+KRAS,G12C,9NZM,9NZM_1,"A,B",True,C,"G12C, C51S, C80L, C121S",X-RAY DIFFRACTION,1.586,"Crystal Structure of Kirsten Rat Sarcoma G12C Complexed with GMPPNP and Covalently Bound to an Adduct of {(2S)-4-[7-(8-chloronaphthalen-1-yl)-2-{[(2S)-1-methylpyrrolidin-2-yl]methoxy}-5,6,7,8-tetrahydropyrido[3,4-d]pyrimidin-4-yl]-1-[(2Z)-2-fluoro-3-(pyridin-2-yl)prop-2-enoyl]piperazin-2-yl}acetonitrile"
+KRAS,G12C,9NFC,9NFC_3,C,True,C,G12C,ELECTRON MICROSCOPY,2.58,Structure of the cross-HLA supertype antibody R302 bound to a class I MHC presenting a divarasib-modified KRAS-G12C peptide on HLA-A*03
+KRAS,G12C,9NFB,9NFB_3,C,True,C,G12C,ELECTRON MICROSCOPY,3.23,Structure of the cross-HLA supertype antibody R302 bound to a class I MHC presenting a divarasib-modified KRAS-G12C peptide on HLA-A*02
+KRAS,G12D,9NF2,9NF2_1,A,True,D,"G12D, C51S, C80L, C118S",X-RAY DIFFRACTION,1.7,KRAS G12D Mutant KRAS 1-169 at 298 K bound to MRTX-1133 and GMPPNP
+KRAS,G12C,9N44,9N44_1,A,True,C,G12C,X-RAY DIFFRACTION,1.11,Crystal structure of human KRAS-G12C covalent bound to Olomorasib
+KRAS,G12D,9L6F,9L6F_4,"D,H,L,P",True,D,G12D,X-RAY DIFFRACTION,3.18,Crystal structure of KRas G12D (GDP) in complex with ASP3082
+KRAS,G12C,9KPN,9KPN_1,"A,B",True,C,G12C,X-RAY DIFFRACTION,1.29,Crystal structure of KRAS-G12C in complex with Compound 20 (JAB-20)
+KRAS,G12C,9KPM,9KPM_1,A,True,C,G12C,X-RAY DIFFRACTION,1.41,Crystal structure of KRAS-G12C in complex with compound 16 (JAB-16)
+KRAS,G12V,9KFL,9KFL_1,"A,D,E,H,K",True,V,G12V,X-RAY DIFFRACTION,3.45,KRAS G12V and peptide complex
+KRAS,G12V,9RK8,9RK8_4,"D,H",False,V,,X-RAY DIFFRACTION,2.63,Crystal Structure of compound 3-mediated ternary complex of KRAS G12V C118S GDP with pVHL:ElonginC:ElonginB
+KRAS,G12D,9U41,9U41_1,A,False,D,,X-RAY DIFFRACTION,1.22,GDP-bound KRAS G12D in complex with 6027
+KRAS,G12D,9WJ6,9WJ6_1,"I,P",True,D,G12D,X-RAY DIFFRACTION,4.54,"An integrated in silico-in vitro workflow for discovering high-affinity, selective antibodies to the KRAS(G12D)-MHC I complex"
+KRAS,G12D,9XAM,9XAM_1,A,True,D,G12D,X-RAY DIFFRACTION,1.23,The crystal structure of KRAS G12D (GDP bound) in complex with RP03514
+KRAS,G12D,9XB3,9XB3_1,A,True,D,G12D,X-RAY DIFFRACTION,1.32,The crystal structure of KRAS G12D (GDP bound) in complex with RP03519
+KRAS,G12D,9XB0,9XB0_1,A,False,D,,X-RAY DIFFRACTION,1.23,Crystal structure of KRAS-G12D/Y96S mutant in complex with MRTX-1133
+KRAS,G12D,9USB,9USB_1,"A,B,C",False,D,,X-RAY DIFFRACTION,2.35,GppNHp-bound KRAS G12D in complex with MCB-294
+KRAS,G12C,9UOH,9UOH_1,A,False,C,,X-RAY DIFFRACTION,1.75,KRasG12C in complex with ASP2453
+KRAS,G12D,9U99,9U99_1,"A,B,C,D",True,D,"G12D,E62K",X-RAY DIFFRACTION,2.5,Crystal structure of KRAS-G12D/E62K mutant in complex with MRTX-1133
+KRAS,G12D,9U97,9U97_1,A,True,D,"G12D,G13D",X-RAY DIFFRACTION,1.79,Crystal structure of KRAS-G12D/G13D mutant in complex with MRTX-1133
+KRAS,G13D,9U97,9U97_1,A,True,D,"G12D,G13D",X-RAY DIFFRACTION,1.79,Crystal structure of KRAS-G12D/G13D mutant in complex with MRTX-1133
+KRAS,G12D,9U95,9U95_1,"A,B",True,D,"G12D,Q99L",X-RAY DIFFRACTION,1.75,Crystal structure of KRAS-G12D/Q99L mutant in complex with MRTX-1133
+KRAS,G12D,9U90,9U90_1,A,True,D,"G12D,E62K",X-RAY DIFFRACTION,1.2,Crystal structure of KRAS-G12D/E62K mutant in complex with GDP
+KRAS,G12D,9U8Z,9U8Z_1,A,True,D,"G12D,Q61H",X-RAY DIFFRACTION,1.2,Crystal structure of KRAS-G12D/Q61H mutant in complex with GDP
+KRAS,Q61H,9U8Z,9U8Z_1,A,True,H,"G12D,Q61H",X-RAY DIFFRACTION,1.2,Crystal structure of KRAS-G12D/Q61H mutant in complex with GDP
+KRAS,G12D,9U8Y,9U8Y_1,A,True,D,"G12D,G13D",X-RAY DIFFRACTION,1.73,Crystal structure of KRAS-G12D/G13D mutant in complex with GDP
+KRAS,G13D,9U8Y,9U8Y_1,A,True,D,"G12D,G13D",X-RAY DIFFRACTION,1.73,Crystal structure of KRAS-G12D/G13D mutant in complex with GDP
+KRAS,G12D,9U8X,9U8X_1,A,True,D,"G12D,R68M",X-RAY DIFFRACTION,1.65,Crystal structure of KRAS-G12D/R68M mutant in complex with GDP
+KRAS,G12D,9U8W,9U8W_1,"A,B",True,D,"G12D,Q99L",X-RAY DIFFRACTION,1.5,Crystal structure of KRAS-G12D/Q99L mutant in complex with GDP
+KRAS,G12D,9U8V,9U8V_1,A,True,D,"G12D,Y96S",X-RAY DIFFRACTION,1.57,Crystal structure of KRAS-G12D/Y96S mutant in complex with GDP
+KRAS,G12D,9U8U,9U8U_1,A,True,D,"G12D,Q61H",X-RAY DIFFRACTION,1.32,Crystal structure of KRAS-G12D/Q61H mutant in complex with MRTX-1133
+KRAS,Q61H,9U8U,9U8U_1,A,True,H,"G12D,Q61H",X-RAY DIFFRACTION,1.32,Crystal structure of KRAS-G12D/Q61H mutant in complex with MRTX-1133
+KRAS,G12D,9U8T,9U8T_1,A,True,D,"G12D,R68M",X-RAY DIFFRACTION,1.4,Crystal structure of KRAS-G12D/R68M mutant in complex with MRTX-1133
+KRAS,G12D,9U8L,9U8L_1,A,True,D,"G12D,Y96S",X-RAY DIFFRACTION,1.23,Crystal structure of KRAS-G12D/Y96S mutant in complex with MRTX-1133
+KRAS,G12D,9U8J,9U8J_1,A,True,D,"G12D,Y96D",X-RAY DIFFRACTION,1.34,Crystal structure of KRAS-G12D/Y96D mutant in complex with MRTX-1133
+KRAS,G12D,9U5T,9U5T_1,A,False,D,,X-RAY DIFFRACTION,1.8,GDP-bound KRAS G12D in complex with MCB-294
+KRAS,G12V,9U50,9U50_1,"A,B,C",False,V,,X-RAY DIFFRACTION,1.87,GDP-bound KRAS G12V in complex with MCB-294
+KRAS,G12D,9U45,9U45_1,A,True,D,G12D,X-RAY DIFFRACTION,1.36,GDP-bound KRAS G12D in complex with 6029
+KRAS,G12D,9U3Z,9U3Z_1,A,True,D,G12D,X-RAY DIFFRACTION,2.60033089206,GDP-bound KRAS G12D in complex with D5543
+KRAS,G12D,9TC6,9TC6_1,A,True,D,G12D,X-RAY DIFFRACTION,1.63,From KRASG12D to pan-KRAS inhibitors
+KRAS,G12D,9TC5,9TC5_1,A,True,D,G12D,X-RAY DIFFRACTION,1.35,From KRASG12D to pan-KRAS inhibitors
+KRAS,G12D,9TC2,9TC2_1,A,True,D,G12D,X-RAY DIFFRACTION,1.3,From KRASG12D to pan-KRAS inhibitors
+KRAS,G12D,9TC0,9TC0_1,A,True,D,G12D,X-RAY DIFFRACTION,1.6,From KRASG12D to pan-KRAS inhibitors
+KRAS,G12D,9TBW,9TBW_1,A,True,D,G12D,X-RAY DIFFRACTION,1.54,From KRASG12D to pan-KRAS inhibitors
+KRAS,G12D,9TBR,9TBR_1,A,False,D,,X-RAY DIFFRACTION,1.65,From KRASG12D to pan-KRAS inhibitors
+KRAS,G12D,9TBM,9TBM_1,"A,B,C",True,D,G12D,X-RAY DIFFRACTION,1.6,From KRASG12D to pan-KRAS inhibitors
+KRAS,G12R,9RKN,9RKN_4,"D,H",False,R,,X-RAY DIFFRACTION,2.85,Crystal Structure of ACBI4-mediated ternary complex of KRAS G12R GCP with pVHL:ElonginC:ElonginB
+KRAS,G12R,9RKJ,9RKJ_4,"D,H",False,R,,X-RAY DIFFRACTION,2.89,Crystal Structure of compound 3-mediated ternary complex of KRAS G12R GCP with pVHL:ElonginC:ElonginB
+KRAS,G12R,9RKE,9RKE_4,"D,H",False,R,,X-RAY DIFFRACTION,2.83,Crystal Structure of compound 1-mediated ternary complex of KRAS G12R GCP with pVHL:ElonginC:ElonginB
+KRAS,G12D,9RKC,9RKC_4,"D,H",False,D,,X-RAY DIFFRACTION,2.19,Crystal Structure of ACBI4-mediated ternary complex of KRAS G12D C118S GDP with pVHL:ElonginC:ElonginB
+KRAS,G12D,9QQ1,9QQ1_1,A,False,D,,X-RAY DIFFRACTION,1.3,"KRAS-G12D(1-169) - GDP IN covalent COMPLEX with compound (3S,4R)-8"
+KRAS,G12D,9QQ0,9QQ0_1,A,False,D,,X-RAY DIFFRACTION,1.546,"KRAS-G12D(1-169) - GDP IN covalent COMPLEX WITH compound (3R,4R)-3"
+KRAS,G12C,9Q2Z,9Q2Z_1,A,True,C,"G12C, T35S, C118S",SOLUTION NMR,,Solution Structure of G12C mutant GppNHp-bound T35S KRAS4b
+KRAS,G12D,9Q2X,9Q2X_1,A,True,D,"G12D,T35S,C118S",SOLUTION NMR,,Solution Structure of G12D mutant GppNHp-bound T35S KRAS4b
+KRAS,G12C,9PZY,9PZY_1,"A,B",True,C,G12C variant,X-RAY DIFFRACTION,2.17,Structure of KRAS G12C bound to Divarasib (GDC6036)
+KRAS,G12C,9PZF,9PZF_1,"A,B",True,C,"G12C variant, C51S, C80L, C118S",X-RAY DIFFRACTION,1.84,Structure of KRAS G12C bound to Compound 4
+KRAS,G12R,9XB7,9XB7_1,A,True,R,G12R,X-RAY DIFFRACTION,1.36,The crystal structure of KRAS G12R (GDP bound) in complex with RP03514
+KRAS,G12R,9XBZ,9XBZ_1,A,True,R,G12R,X-RAY DIFFRACTION,1.34,The crystal structure of KRAS G12R (GDP bound) in complex with RP03519
+KRAS,G12V,9XF7,9XF7_1,A,True,V,G12V,X-RAY DIFFRACTION,1.34,The crystal structure of KRAS G12V (GDP bound) in complex with RP03514
+KRAS,G12V,9XF8,9XF8_1,A,True,V,G12V,X-RAY DIFFRACTION,1.26,The crystal structure of KRAS G12V (GDP bound) in complex with RP03519
+KRAS,G12C,9XZ1,9XZ1_2,B,False,C,,X-RAY DIFFRACTION,1.96,KRAS(G12C)-RNK07311-HSP90(N-terminus)
+KRAS,G12D,9YMN,9YMN_1,A,True,D,"G12D, C118A",X-RAY DIFFRACTION,1.25,Crystal Structure of human KRAS G12D in complex with GDP and compound 7
+KRAS,G12D,9YMO,9YMO_1,A,True,D,"G12D, C118A",X-RAY DIFFRACTION,1.25,Crystal Structure of human KRAS G12D in complex with GDP and AM-2383
+KRAS,G12D,9YMP,9YMP_1,A,True,D,"G12D, C118A",X-RAY DIFFRACTION,1.12,Crystal Structure of human KRAS G12D in complex with GMPPCP and AM-2383
+KRAS,G12V,9YMQ,9YMQ_1,A,True,V,"G12V, C118A",X-RAY DIFFRACTION,1.2,Crystal Structure of human KRAS G12V in complex with GDP and AM-2383
+KRAS,G12V,9YMR,9YMR_1,A,True,V,"G12V variant, C118A",X-RAY DIFFRACTION,1.2,Crystal Structure of human KRAS G12V in complex with GMPPCP and AM-2383
+KRAS,G12C,9YOW,9YOW_1,"A,C",True,C,G12C,X-RAY DIFFRACTION,1.57,Crystal structure of GMPPNP bound KRAS G12C in complex with CYPA and RMC-4791
+KRAS,Q61H,9Z50,9Z50_1,"P,E",True,H,Q61H,X-RAY DIFFRACTION,2.9,Q61H_Sahin-1 TCR in complex with HLA-A*01:01 presenting KRAS Q61H 10mer peptide (55-ILDTAGHEEY-64)
+KRAS,Q61K,9ZCL,9ZCL_1,P,False,K,,X-RAY DIFFRACTION,2.3,N17.3.2 NRASQ61K HLA A1 complex
+KRAS,G13D,9ZO9,9ZO9_1,A,True,D,"G13D, C51S, C80L, C118S",X-RAY DIFFRACTION,1.7,KRAS G13D Mutant in Complex with GDP and Compound 6.
+KRAS,G12V,9ZPA,9ZPA_1,"A,B",True,V,"G12V, C51S, C80L, C118S",X-RAY DIFFRACTION,1.68,KRAS G12V Mutant in Complex with GDP and Compound 12.
+KRAS,G12V,9ZPE,9ZPE_1,"A,B",True,V,"G12V, C51S, C80L, C118S",X-RAY DIFFRACTION,1.91,KRAS G12V Mutant in Complex with GDP and Compound 8.
+KRAS,Q61H,36JN,36JN_1,"A,B",False,H,,X-RAY DIFFRACTION,1.57,"Tri-complex of Compound 2, KRas Q61H, and CypA"
+KRAS,Q61H,36JO,36JO_1,"A,B",False,H,,X-RAY DIFFRACTION,1.56,"Tri-complex of Compound 3, KRas Q61H, and CypA"
+KRAS,Q61H,36JS,36JS_1,"A,B",False,H,,X-RAY DIFFRACTION,1.75,"Tri-complex of RMC-0708, KRas Q61H, and CypA"
+KRAS,G12D,36KO,36KO_1,"A,B",True,D,G12D,X-RAY DIFFRACTION,1.21,"Tri-complex of Compound 15 O-acyl adduct, KRAS G12D, and CypA"
+KRAS,G12D,36KQ,36KQ_1,"A,B",False,D,,X-RAY DIFFRACTION,1.25,"Tri-complex of Compound 23, KRas G12D, and CypA"
+KRAS,G12D,36KR,36KR_1,"A,B",True,D,G12D,X-RAY DIFFRACTION,1.31,"Tri-complex of Compound 24, KRas G12D, and CypA"
+KRAS,G12D,36KU,36KU_2,"A,B",False,D,,X-RAY DIFFRACTION,1.24,"Tri-complex of Compound 30, KRAS G12D, and CypA"
+KRAS,G12V,7STF,7STF_2,C,True,V,G12V,ELECTRON MICROSCOPY,3.14,Structure of KRAS G12V/HLA-A*03:01 in complex with antibody fragment V2
+KRAS,G12V,6O53,6O53_3,C,False,V,,X-RAY DIFFRACTION,1.4,Structure of HLA-A2:01 with peptide MM96
+KRAS,G12V,6O51,6O51_3,C,False,V,,X-RAY DIFFRACTION,1.55,Structure of HLA-A2:01 with peptide MM90
+KRAS,G12D,36KW,36KW_1,"A,B",True,D,G12D,X-RAY DIFFRACTION,1.11,"Tri-complex of Compound 42, KRas G12D, and CypA"
+KRAS,G12D,36KV,36KV_1,"A,B",True,D,G12D,X-RAY DIFFRACTION,1.46,"Tri-complex of Compound 37, KRas G12D, and CypA"
+KRAS,G12D,36KT,36KT_1,"A,B",False,D,,X-RAY DIFFRACTION,1.11,"Tri-complex of Compound 27, KRas G12D, and CypA"
+KRAS,G12D,36KS,36KS_1,"A,B",True,D,G12D,X-RAY DIFFRACTION,1.46,"Tri-complex of Compound 25, KRas G12D, and CypA"
+KRAS,G12D,36KP,36KP_1,"A,B",True,D,G12D,X-RAY DIFFRACTION,1.34,"Tri-complex of Compound 15 N-acyl adduct, KRAS G12D, and CypA"
+KRAS,Q61H,36JR,36JR_1,"A,B",False,H,,X-RAY DIFFRACTION,1.88,"Tri-complex of Compound 12, KRas Q61H, and CypA"
+KRAS,Q61H,36JQ,36JQ_1,"A,B",False,H,,X-RAY DIFFRACTION,1.32,"Tri-complex of Compound 11, KRas Q61H, and CypA"
+KRAS,Q61H,36JP,36JP_1,"A,B",False,H,,X-RAY DIFFRACTION,1.7,"Tri-complex of Compound 9, KRas Q61H, and CypA"
+KRAS,Q61H,36JM,36JM_1,"A,B",False,H,,X-RAY DIFFRACTION,1.4,"Tri-complex of Compound 1, KRas Q61H, and CypA"
+MAP2K1,C121S,7F2X,7F2X_1,A,True,S,C121S,X-RAY DIFFRACTION,2.007,Crystal structure of MEK1 C121S mutant
+PIK3CA,H1047R,3HIZ,3HIZ_1,A,True,R,H1047R,X-RAY DIFFRACTION,3.3,Crystal structure of p110alpha H1047R mutant in complex with niSH2 of p85alpha
+PIK3CA,H1047R,3HHM,3HHM_1,A,True,R,H1047R,X-RAY DIFFRACTION,2.8,Crystal structure of p110alpha H1047R mutant in complex with niSH2 of p85alpha and the drug wortmannin
+PIK3CA,H1047L,7L1D,7L1D_3,C,False,L,,X-RAY DIFFRACTION,3.11,Crystal structure of human 21LT2-2 TCR bound to HLA-A*03:01 in complex with a mutant PIK3CA peptide
+PIK3CA,H1047L,7RRG,7RRG_5,C,True,L,H1047L,X-RAY DIFFRACTION,2.12,Crystal structure of human 0606T1-2 TCR bound to HLA-A*03:01 in complex with a mutant PIK3CA peptide
+PIK3CA,H1047R,8TGD,8TGD_1,"A,C",True,R,H1047R,X-RAY DIFFRACTION,2.928,"STX-478, a Mutant-Selective, Allosteric Inhibitor bound to H1047R PI3Kalpha"
+PIK3CA,E545K,8GUD,8GUD_1,A,False,K,,ELECTRON MICROSCOPY,2.62,Cryo-EM structure of cancer-specific PI3Kalpha mutant E545K in complex with BYL-719
+PIK3CA,H1047R,8GUB,8GUB_1,A,False,R,,ELECTRON MICROSCOPY,2.73,Cryo-EM structure of cancer-specific PI3Kalpha mutant H1047R in complex with BYL-719
+PIK3CA,E542K,8GUA,8GUA_1,A,False,K,,ELECTRON MICROSCOPY,2.77,Cryo-EM structure of cancer-specific PI3Kalpha mutant E542K in complex with BYL-719
+PIK3CA,H1047L,7L1C,7L1C_3,C,False,L,,X-RAY DIFFRACTION,1.96,Crystal structure of HLA-A*03:01 in complex with a mutant PIK3CA peptide
+PIK3CA,H1047R,8TS8,8TS8_1,A,True,R,H1047R,X-RAY DIFFRACTION,2.72,p85alpha/p110alpha heterodimer H1047R mutant
+PIK3CA,H1047R,8TS9,8TS9_1,A,True,R,H1047R,X-RAY DIFFRACTION,2.83,Human PI3K p85alpha/p110alpha H1047R bound to compound 1
+PIK3CA,H1047R,8TSA,8TSA_1,A,True,R,H1047R,X-RAY DIFFRACTION,2.51,Human PI3K p85alpha/p110alpha H1047R bound to compound 2
+PIK3CA,H1047R,8TSC,8TSC_1,A,True,R,H1047R,X-RAY DIFFRACTION,3.62,Human PI3K p85alpha/p110alpha H1047R bound to compound 3
+PIK3CA,H1047R,8V8H,8V8H_1,"A,C",True,R,H1047R,X-RAY DIFFRACTION,3.58,PI3Ka H1047R co-crystal structure with inhibitor in cryptic pocket near H1047R (compound 4).
+PIK3CA,H1047R,8V8I,8V8I_1,"A,C",False,R,,X-RAY DIFFRACTION,3.2,PI3Ka H1047R co-crystal structure with inhibitor in cryptic pocket (compound 5).
+PIK3CA,H1047R,8V8U,8V8U_1,"A,C",True,R,H1047R,X-RAY DIFFRACTION,2.93,PI3Ka H1047R co-crystal structure with inhibitor in cryptic pocket near H1047R (compound 12).
+PIK3CA,H1047L,8VCL,8VCL_3,C,False,L,H2L,X-RAY DIFFRACTION,2.4,Crystal structure of HLA-A*03:01 in complex with a mutant PIK3CA peptide
+PIK3CA,H1047R,8W9A,8W9A_1,A,False,R,,ELECTRON MICROSCOPY,2.7,CryoEM structure of human PI3K-alpha (P85/P110-H1047R) with QR-7909 binding at an allosteric site
+PIK3CA,H1047R,8W9B,8W9B_1,A,False,R,,ELECTRON MICROSCOPY,3.0,CryoEM structure of human PI3K-alpha (P85/P110-H1047R) with QR-8557 binding at an allosteric site
+PIK3CA,H1047L,9ASG,9ASG_3,C,False,L,"H2L, W6Bta",X-RAY DIFFRACTION,2.03,Crystal structure of HLA-A*03:01 in complex with a mutant PIK3CA peptide analogue (Trp-6 Bta)
+PIK3CA,H1047L,9CWZ,9CWZ_3,C,False,L,H2L,X-RAY DIFFRACTION,2.05,Crystal structure of HLA-A*03:02 in complex with a mutant PIK3CA peptide
+PIK3CA,H1047L,9CX0,9CX0_3,C,False,L,H2L,X-RAY DIFFRACTION,1.92,Crystal structure of HLA-A*03:01 E152V mutant in complex with a mutant PIK3CA peptide
+PIK3CA,H1047L,9CX1,9CX1_3,C,False,L,H2L,X-RAY DIFFRACTION,2.0,Crystal structure of HLA-A*03:01 L156Q mutant in complex with a mutant PIK3CA peptide
+PIK3CA,H1047L,9CX2,9CX2_3,C,False,L,H2L,X-RAY DIFFRACTION,2.3,Crystal structure of HLA-A*03:01 L156Q mutant in complex with a mutant PIK3CA peptide
+PIK3CA,H1047R,9LWS,9LWS_1,A,False,R,,ELECTRON MICROSCOPY,2.94,Cryo-EM structure of PI3Kalpha H1047R in complex with compound UCL-TRO-1938
+PIK3CA,H1047R,9LWR,9LWR_1,A,True,R,H1047R,ELECTRON MICROSCOPY,3.3,Cryo-EM structure of PI3Kalpha H1047R in complex with compound UCL-TRO-1938
+PIK3CA,H1047R,8V8V,8V8V_1,"A,C",True,R,H1047R,X-RAY DIFFRACTION,2.61,PI3Ka H1047R co-crystal structure with inhibitor in cryptic pocket near H1047R (compound 7).
+PIK3CA,H1047R,8V8J,8V8J_1,"A,C",False,R,,X-RAY DIFFRACTION,3.35,PI3Ka H1047R co-crystal structure with inhibitors in two cryptic pockets (compounds 4 and 5).
+PIK3CA,H1047R,9YF2,9YF2_1,A,False,R,,X-RAY DIFFRACTION,3.61,Crystal structure of PI3Ka H1047R mutant in complex with PRT7140 in allosteric pocket
+PIK3CA,E542K,9XW8,9XW8_1,A,False,K,,ELECTRON MICROSCOPY,2.86,Cryo-EM structure of PI3Kalpha E542K mutation in complex with STX-478
+PIK3CA,E545K,9XW7,9XW7_1,A,False,K,,ELECTRON MICROSCOPY,3.01,Cryo-EM structure of PI3Kalpha E545K mutation in complex with STX-478
+PIK3CA,H1047R,9XW5,9XW5_1,A,False,R,,ELECTRON MICROSCOPY,3.31,Cryo-EM structure of PI3Kalpha H1047R mutation in complex with STX-478
+PTPN11,Y279C,4DGX,4DGX_1,A,True,C,Y279C,X-RAY DIFFRACTION,2.3,LEOPARD Syndrome-Associated SHP2/Y279C mutant
+PTPN11,Y279C,4GWF,4GWF_1,"A,B",True,C,Y279C,X-RAY DIFFRACTION,2.1,Crystal structure of the tyrosine phosphatase SHP-2 with Y279C mutation
+PTPN11,D61G,4H1O,4H1O_1,A,True,G,D61G,X-RAY DIFFRACTION,2.2,Crystal structure of the tyrosine phosphatase SHP-2 with D61G mutation
+PTPN11,Q506P,4H34,4H34_1,A,True,P,Q506P,X-RAY DIFFRACTION,2.7,Crystal structure of the tyrosine phosphatase SHP-2 with Q506P mutation
+PTPN11,N308D,4NWF,4NWF_1,"A,B",True,D,N308D,X-RAY DIFFRACTION,2.1,Crystal structure of the tyrosine phosphatase SHP-2 with N308D mutation
+PTPN11,E139D,4NWG,4NWG_1,"A,B",True,D,E139D,X-RAY DIFFRACTION,2.45,Crystal structure of the tyrosine phosphatase SHP-2 with E139D mutation
+PTPN11,A461T,4OHD,4OHD_1,A,True,T,A461T,X-RAY DIFFRACTION,2.7,LEOPARD Syndrome-Associated SHP2/A461T mutant
+PTPN11,Q506P,4OHH,4OHH_1,A,True,P,Q506P,X-RAY DIFFRACTION,2.7,LEOPARD Syndrome-Associated SHP2/Q506P mutant
+PTPN11,T468M,4OHL,4OHL_1,"A,B",True,M,T468M,X-RAY DIFFRACTION,2.4,LEOPARD Syndrome-Associated SHP2/T468M mutant
+PTPN11,E76Q,5IBS,5IBS_1,"A,B",True,Q,E76Q,X-RAY DIFFRACTION,2.32,"Structure of E76Q, a Cancer-Associated Mutation of the Oncogenic Phosphatase SHP2"
+PTPN11,E76A,5XZR,5XZR_1,A,False,A,,X-RAY DIFFRACTION,2.8,The atomic structure of SHP2 E76A mutant in complex with allosteric inhibitor 9b
+PTPN11,N308D,6ATD,6ATD_1,"A,B",True,D,N308D,X-RAY DIFFRACTION,2.5,Oxidized SHP2 forms a disulfide bond between Cys367 and Cys459
+PTPN11,E76K,6CRG,6CRG_1,"A,B",True,K,E76K,X-RAY DIFFRACTION,2.75,Crystal Structure of Shp2 E76K GOF Mutant in complex with SHP099
+PTPN11,E76A,7EMN,7EMN_1,"A,B",True,A,E76A,X-RAY DIFFRACTION,3.0,The atomic structure of SHP2 E76A mutant
+PTPN11,E76K,6CRF,6CRF_1,"A,B",True,K,E76K,X-RAY DIFFRACTION,2.62,Crystal Structure of Shp2 E76K GOF Mutant in the Open Conformation
+PTPN11,E76K,6CMS,6CMS_1,A,True,K,E76K,X-RAY DIFFRACTION,2.68,Closed structure of active SHP2 mutant E76K bound to SHP099 inhibitor
+PTPN11,E76D,6CMR,6CMR_1,A,True,D,E76D,X-RAY DIFFRACTION,2.21,Closed structure of active SHP2 mutant E76D bound to SHP099 inhibitor
+PTPN11,T42A,9EIK,9EIK_1,A,True,A,T42A,X-RAY DIFFRACTION,1.25,Crystal structure of N-SH2 domain of SHP2 with T42A mutation bound to GAB1 tyrosine phosphorylated peptide (624-633) QVEpYLDLDLD
+PTPN11,T42A,9EIC,9EIC_1,A,True,A,T42A,X-RAY DIFFRACTION,1.58,Crystal structure of unbound N-SH2 domain of SHP2 with T42A mutation
+RAF1,R256S,9S2I,9S2I_2,P,True,S,R256S,X-RAY DIFFRACTION,1.67,"Ternary structure of 14-3-3, CRAF R256S NS mutant phosphopeptide (pS259), and compound 78 (1124378)"
+RAF1,S257L,9S2J,9S2J_2,P,True,L,S257L,X-RAY DIFFRACTION,1.5,"Ternary structure of 14-3-3s, CRAF S257L NS mutant phosphopeptide (pS259) and compound 78 (1084378)"
+RAF1,V263A,9S2K,9S2K_2,P,True,A,V263A,X-RAY DIFFRACTION,2.15,"Ternary structure of 14-3-3s, CRAF V263A NS mutant phosphopeptide (pS259), and compound 78 (1124378)"
+RAF1,R256S,9S2L,9S2L_2,"H,S",False,S,,X-RAY DIFFRACTION,1.85,"Ternary structure of 14-3-3s, CRAF R256S NS mutant phosphopeptide (pS259), and compound 23 (1083848)"
+RAF1,S257L,9S2M,9S2M_2,"H,S",True,L,S257L,X-RAY DIFFRACTION,2.0,"Ternary structure of 14-3-3s, CRAF S257L NS mutant phosphopeptide (pS259), and compound 23 (1083848)"
+RAF1,V263A,9S2N,9S2N_2,"H,S",True,A,V263A,X-RAY DIFFRACTION,1.85,"Ternary structure of 14-3-3s, CRAF V263A NS mutant phosphopeptide (pS259), and compound 23 (1083848)"
+RAF1,R256S,9S2O,9S2O_2,"H,S",True,S,R256S,X-RAY DIFFRACTION,1.8,"Ternary structure of 14-3-3s, CRAF R256S NS mutant phosphopeptide (pS259), and compound 22 (1083853)"
+RAF1,V263A,9S2P,9S2P_2,P,True,A,V263A,X-RAY DIFFRACTION,1.5,"Ternary structure of 14-3-3s, CRAF V263A NS mutant phosphopeptide (pS259), and compound 22 (1083853)"

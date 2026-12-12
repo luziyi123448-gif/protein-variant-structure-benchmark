@@ -1,0 +1,220 @@
+{
+  "checked_local_date": "2026-11-13",
+  "crossref": [
+    {
+      "doi": "10.1038/s41467-025-60641-4",
+      "title": [
+        "Deep mutational scanning of the multi-domain phosphatase SHP2 reveals mechanisms of regulation and pathogenicity"
+      ],
+      "type": "journal-article",
+      "update-to": [],
+      "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+      "relation": {}
+    },
+    {
+      "type": "journal-article",
+      "doi": "10.1038/s41467-018-06814-w",
+      "update-to": [],
+      "relation": {
+        "has-review": [
+          {
+            "id-type": "doi",
+            "id": "10.3410/f.734314845.793556324",
+            "asserted-by": "object"
+          }
+        ]
+      },
+      "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+      "title": [
+        "Mechanism of activating mutations and allosteric drug inhibition of the phosphatase SHP2"
+      ]
+    },
+    {
+      "doi": "10.1038/s41467-022-31690-w",
+      "title": [
+        "Qualitative differences in disease-associated MEK mutants reveal molecular signatures and aberrant signaling-crosstalk in cancer"
+      ],
+      "type": "journal-article",
+      "update-to": [],
+      "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+      "relation": {}
+    },
+    {
+      "doi": "10.1126/science.adp2742",
+      "title": [
+        "BRAF oncogenic mutants evade autoinhibition through a common mechanism"
+      ],
+      "type": "journal-article",
+      "update-to": [],
+      "update-policy": "https://doi.org/10.34133/aaas_crossmark",
+      "relation": {}
+    },
+    {
+      "doi": "10.1016/j.apsb.2026.07.003",
+      "title": [
+        "Molecular architecture responsible for specific inhibition of oncogenic PI3Kα mutants by RLY-2608 and STX-478"
+      ],
+      "type": "journal-article",
+      "update-to": [],
+      "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+      "relation": {}
+    },
+    {
+      "doi": "10.1016/j.csbj.2023.10.003",
+      "title": [
+        "Beyond structural bioinformatics for genomics with dynamics characterization of an expanded KRAS mutational landscape"
+      ],
+      "type": "journal-article",
+      "update-to": [],
+      "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+      "relation": {
+        "has-preprint": [
+          {
+            "id-type": "doi",
+            "id": "10.1101/2023.04.28.536249",
+            "asserted-by": "object"
+          }
+        ]
+      }
+    },
+    {
+      "doi": "10.1093/rescon/vmag103",
+      "title": [
+        "The utility of chorionic villus sample cells for functionally assessing noonan syndrome variants"
+      ],
+      "type": "journal-article",
+      "update-to": [],
+      "update-policy": null,
+      "relation": {}
+    },
+    {
+      "doi": "10.1021/acs.jcim.5c00134",
+      "title": [
+        "Machine Learning and Structural Dynamics-Based Approach to Reveal Molecular Mechanism of PTEN Missense Mutations Shared by Cancer and Autism Spectrum Disorder"
+      ],
+      "type": "journal-article",
+      "update-to": [],
+      "update-policy": null,
+      "relation": {}
+    },
+    {
+      "doi": "10.1021/bi5002695",
+      "title": [
+        "Molecular Basis of Gain-of-Function LEOPARD Syndrome-Associated\nSHP2 Mutations"
+      ],
+      "type": "journal-article",
+      "update-to": [],
+      "update-policy": null,
+      "relation": {}
+    }
+  ],
+  "europepmc": [
+    {
+      "id": "42764855",
+      "doi": "10.1016/j.apsb.2026.07.003",
+      "title": "Molecular architecture responsible for specific inhibition of oncogenic PI3K&lt;i&gt;α&lt;/i&gt; mutants by RLY-2608 and STX-478.",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "commentCorrectionList": null
+    },
+    {
+      "id": "42048443",
+      "doi": "10.1073/pnas.2602101123",
+      "title": "Restoring the 14-3-3/CRAF regulatory interaction in Noonan syndrome using molecular glues.",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "commentCorrectionList": null
+    },
+    {
+      "id": "40440367",
+      "doi": "10.1126/science.adp2742",
+      "title": "BRAF oncogenic mutants evade autoinhibition through a common mechanism.",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "Journal Article",
+          "Research Support, N.I.H., Extramural"
+        ]
+      },
+      "commentCorrectionList": null
+    },
+    {
+      "id": "35831322",
+      "doi": "10.1038/s41467-022-31690-w",
+      "title": "Qualitative differences in disease-associated MEK mutants reveal molecular signatures and aberrant signaling-crosstalk in cancer.",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "commentCorrectionList": null
+    },
+    {
+      "id": "32641410",
+      "doi": "10.1158/0008-5472.can-20-0865",
+      "title": "Leveraging Systematic Functional Analysis to Benchmark an <i>In Silico</i> Framework Distinguishes Driver from Passenger MEK Mutants in Cancer.",
+      "pubTypeList": {
+        "pubType": [
+          "article-commentary",
+          "Comment",
+          "Research Support, Non-U.S. Gov't",
+          "Journal Article",
+          "Research Support, N.I.H., Extramural"
+        ]
+      },
+      "commentCorrectionList": {
+        "commentCorrection": [
+          {
+            "source": "MED",
+            "id": "33008803",
+            "reference": "Cancer Res. 2020 Oct 1;80(19):4042-4043. doi: 10.1158/0008-5472.CAN-20-2611",
+            "type": "Comment in",
+            "orderIn": 1
+          },
+          {
+            "source": "MED",
+            "id": "33008803",
+            "reference": "Cancer Res. 2020 Oct 1;80(19):4042-4043. doi: 10.1158/0008-5472.CAN-20-2611",
+            "type": "Comment on",
+            "orderIn": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "26037647",
+      "doi": "10.1158/1541-7786.mcr-15-0203",
+      "title": "Biochemical and Structural Analysis of Common Cancer-Associated KRAS Mutations.",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "Journal Article"
+        ]
+      },
+      "commentCorrectionList": null
+    },
+    {
+      "id": "24935154",
+      "doi": "10.1021/bi5002695",
+      "title": "Molecular basis of gain-of-function LEOPARD syndrome-associated SHP2 mutations.",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article",
+          "Research Support, N.I.H., Extramural"
+        ]
+      },
+      "commentCorrectionList": null
+    }
+  ]
+}
